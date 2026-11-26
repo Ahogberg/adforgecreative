@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: guide.guide.subtitle,
     robots: guide.status === 'preview' ? { index: false, follow: false } : undefined,
     openGraph: { title: guide.guide.title, description: guide.guide.subtitle, images: [{ url: guide.guide.cover }] },
+    twitter: { card: 'summary_large_image', title: guide.guide.title, description: guide.guide.subtitle, images: [guide.guide.cover] },
   };
 }
 
