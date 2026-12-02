@@ -1,0 +1,28 @@
+---
+version: 1
+slug: "app-page-tsx"
+primary_target: "app/page.tsx"
+related_targets: []
+---
+
+# Surface brief: homepage (premium scroll)
+
+Scope: afterwordmonthly.com homepage, Persuade mode. Visitor: founder of a US advisory firm (fractional CFO, exit/M&A, RevOps) with a podcast. Job: feel that Afterword is a tailored, editor-led experience; action: paste podcast → see 5 best episodes → $500 pilot. Proof: process demonstrated on a labelled SAMPLE (The Exit Room, synthetic); no clients, testimonials, logos or follower counts exist. Constraints: existing calm brand (established world), no produced short film promised, real editor portrait only.
+
+## Direction contract
+
+THESIS: The page is the editor's desk: one sentence from a real recording, underlined, becomes everything the client gets. It refuses the category default of a headline over a feature-card grid and the "agency deliverables list".
+
+OWN-WORLD: The existing Afterword world: warm paper ground (#f6f2ea), Libre Caslon display, Figtree text, forest green (#1f4d3a) as the single accent for the underline, actions and the price; white cards with hairline rules and soft long shadows; mono timestamps.
+
+STORY: The visitor sees their own medium (a transcript) treated with care, watches one line become a guide cover and a post, opens the guide spread, sees a month planned around it, tries the podcast tool, and starts a $500 pilot with money back.
+
+FIRST VIEWPORT: Nav across the top (wordmark, How it works, Sample month, Pricing, green "Start with a $500 pilot"). Left two-thirds: two-line Caslon headline "We listen to every minute. You keep the best ones.", lede, the podcast input with green "Find my best episodes", then editor signature (real portrait) and the pilot line. Lower band, full width: transcript card (left, ~47%) with the 14:32 line underlined in green; "This line becomes…" card (right) holding a guide cover and a post built from that line.
+
+FORM: Editor-led comp (lugn-3-redaktoren.png) leading a scroll story into the guide spread (lugn-1) and month plan (lugn-2). seed: none (pinned) — user: "extremt långt från vår nuvarande lugna branding"; "Håller med dig, skitsnyggt. Gillar visserligen skiss 1 också med uppslaget".
+
+Signature interaction: on scroll, the underlined line travels from the transcript into the guide cover and post; the podcast tool returns a ranked list of the visitor's five strongest episodes in place. Motion grammar: slow fades and one underline draw, all disabled under reduced motion.
+
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+
+Approved comp: .impeccable/mocks/lugn-3-redaktoren.png (sections: lugn-1-guiden.png, lugn-2-manadsplanen.png)
