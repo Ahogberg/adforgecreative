@@ -42,7 +42,7 @@ const priceItems = [
   'One episode you already recorded, up to 75 minutes',
   'The guide and the month built from it, live within 48 hours of complete intake',
   'One consolidated revision round',
-  'Your money back if you wouldn’t publish it',
+  'Your money back if you wouldn’t\u00a0publish\u00a0it',
 ];
 
 export default function Home() {
@@ -191,8 +191,8 @@ export default function Home() {
       </section>
 
       <section className="pricing pricing-calm" id="pricing" aria-labelledby="pricing-title"><div className="container pricing-grid">
-        <div className="price-card"><div className="price-head"><span><small>Afterword pilot</small><b>One episode, one campaign</b></span><strong>$500<small> once</small></strong></div><ul>{priceItems.map(item => <li key={item}><Check size={18} />{item}</li>)}</ul><Link className="button button-primary button-full" href="/apply">Start with a $500 pilot</Link><p>No sales call. Apply with a link to the episode.</p></div>
         <div className="pricing-copy"><h2 id="pricing-title">Start with one episode. Stay if it works.</h2><p>The pilot is your first campaign, built from an episode you have already recorded. The scope is fixed, so there are no hours to track and nothing to negotiate. Anything outside it, I quote before I start.</p><div className="ladder" aria-label="After the pilot"><p className="ladder-title">After the pilot</p><p>If it works, we continue month by month, one recording at a time: the full month, everything listed here, for $1,500/month. No long-term contract.</p></div></div>
+        <div className="price-card"><div className="price-head"><span><small>Afterword pilot</small><b>One episode, one campaign</b></span><strong>$500<small> once</small></strong></div><ul>{priceItems.map(item => <li key={item}><Check size={18} />{item}</li>)}</ul><Link className="button button-primary button-full" href="/apply">Start with a $500 pilot</Link><p>No sales call. Apply with a link to the episode.</p></div>
       </div></section>
 
       <section className="faq-section container"><div><h2>Questions I get asked</h2></div><div className="faq-list">

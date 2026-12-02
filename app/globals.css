@@ -650,3 +650,8 @@ h2 { margin: 0; font-size: clamp(36px, 3.8vw, 56px); line-height: 1.08; letter-s
   .spread-book .spread-right { background: url('/home/spread-book-right.webp') center / 100% 100% no-repeat; padding: 10% 16% 17% 10%; border-top: 0; }
   .spread-book .spread-left img { width: 100%; margin: auto 0 0; border-radius: 2px; }
 }
+
+/* review 3: copy before card on mobile, card left on desktop; balanced closing headline */
+@media (min-width: 901px) { .pricing-calm .price-card { order: -1; } }
+.final-cta h2 { text-wrap: balance; }
+.pricing-calm .pricing-grid > div.pricing-copy > p { max-width: 480px; margin: 24px 0 0; color: var(--ink-3); font-size: 17px; line-height: 1.65; }
