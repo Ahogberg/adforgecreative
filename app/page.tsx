@@ -4,6 +4,7 @@ import { Check } from 'lucide-react';
 import { MainNav, SiteFooter } from './site-chrome';
 import { PodcastFinder } from './podcast-finder';
 import { Reveal } from './reveal';
+import { DrawWhenSeen } from './draw-when-seen';
 
 // Sample content: The Exit Room is a fictional show, labelled as a sample wherever it appears.
 const transcript: Array<[string, string]> = [
@@ -38,17 +39,10 @@ const plan = themes.map((theme, w) => ({
 }));
 
 const priceItems = [
-  'One source recording, up to 75 minutes',
-  'One designed 8–16 page guide',
-  'Eight LinkedIn posts, each with a visual',
-  'One LinkedIn carousel',
-  'Motion clips, plus captioned speaker clips from video',
-  'An editorial brief and a 30-day publishing plan',
-  'Three nurture emails',
-  'One landing-page copy package',
-  'Brand, source, and layout quality checks',
+  'One episode you already recorded, up to 75 minutes',
+  'The guide and the month built from it, live within 48 hours of complete intake',
   'One consolidated revision round',
-  'A map of your back catalogue when you join',
+  'Your money back if you wouldn’t publish it',
 ];
 
 export default function Home() {
@@ -70,7 +64,7 @@ export default function Home() {
         </div>
 
         <div className="desk-cards">
-          <article className="desk-card transcript" aria-label="Sample transcript, The Exit Room episode 42">
+          <DrawWhenSeen as="article" className="desk-card transcript" aria-label="Sample transcript, The Exit Room episode 42">
             <header className="desk-card-head">
               <div>
                 <p className="desk-card-title">The Exit Room, episode 42</p>
@@ -88,7 +82,7 @@ export default function Home() {
                 </li>
               ))}
             </ol>
-          </article>
+          </DrawWhenSeen>
 
           <article className="desk-card desk-becomes" aria-label="What the underlined line becomes">
             <header className="desk-card-head">
@@ -123,11 +117,10 @@ export default function Home() {
       <section className="story story-guide" id="how" aria-labelledby="guide-title">
         <Reveal className="container wide">
           <div className="story-head">
-            <p className="section-label">01 · The guide</p>
             <h2 id="guide-title">Your best episode, made into something your clients keep.</h2>
-            <p>Every month starts with one recording. Your editor finds the argument in it and sets it as a designed 8–16 page guide in your brand, with every quote checked against the minute it was said.</p>
+            <p>Every month starts with one recording. I find the argument in it and set it as a designed 8–16 page guide in your brand, with every quote checked against the minute it was said.</p>
           </div>
-          <div className="spread" role="img" aria-label="Sample guide spread: Why buyers walk away, from The Exit Room episode 42">
+          <div className="spread spread-book" role="img" aria-label="Sample guide spread: Why buyers walk away, from The Exit Room episode 42">
             <div className="spread-page spread-left">
               <div className="spread-running"><span>The Exit Room, episode 42</span><span className="sample-tag">Sample</span></div>
               <p className="spread-title">Why buyers walk away</p>
@@ -154,7 +147,6 @@ export default function Home() {
       <section className="story story-plan" aria-labelledby="plan-title">
         <Reveal className="container wide">
           <div className="story-head">
-            <p className="section-label">02 · The month</p>
             <h2 id="plan-title">One episode. A month that holds together.</h2>
             <p>The guide is the anchor. Posts, emails, a carousel and clips carry the same argument through the month, each on its own day, each tied to a minute of the recording.</p>
           </div>
@@ -180,15 +172,6 @@ export default function Home() {
               ))}
             </ol>
           </div>
-          <ul className="package-line">
-            <li>A designed 8–16 page guide</li>
-            <li>Eight LinkedIn posts with visuals</li>
-            <li>A LinkedIn carousel</li>
-            <li>Motion clips, plus captioned speaker clips when you send the video</li>
-            <li>Three nurture emails</li>
-            <li>Landing-page copy</li>
-            <li>An editorial brief and this 30-day plan, as a calendar file</li>
-          </ul>
         </Reveal>
       </section>
 
@@ -197,31 +180,30 @@ export default function Home() {
         <Reveal className="container editor-letter">
           <img src="/editor-portrait.webp" alt="Andreas Högberg, founder and editor of Afterword" loading="lazy" />
           <div>
-            <p className="section-label">03 · The editor</p>
             <h2 id="editor-title">One person reads every word before you do.</h2>
             <p>I started Afterword because I kept watching small firms give a genuinely good hour of talk to forty people, and then never use it again. The recording sat in a folder. The insight went nowhere.</p>
-            <p>We use AI for transcription and first passes. Then I read all of it, check every quote against the recording, fix the argument, and sign off before you see anything. I take a few clients and would rather turn down a project than hand over something I would not publish myself.</p>
+            <p>AI handles transcription and first passes. Then I read all of it, check every quote against the recording, fix the argument, and sign off before you see anything. I take a few clients and would rather turn down a project than hand over something I would not publish myself.</p>
             <p className="editor-sign"><strong>Andreas Högberg</strong><span>Founder and editor, Afterword</span></p>
           </div>
         </Reveal>
       </section>
 
-      <section className="pricing" id="pricing"><div className="container pricing-grid">
-        <div><p className="section-label">Pricing</p><h2>Start with one episode. Stay if it works.</h2><p>The pilot is your first campaign, built from an episode or webinar you have already recorded. The scope is fixed, so there are no hours to track and nothing to negotiate. Anything outside it is quoted before we start.</p><div className="risk-free"><strong>Money back if you wouldn&apos;t publish it</strong><p>Pay $500, get your guide and package within 48 hours of complete intake. If you would not publish it, you get your money back.</p></div><div className="ladder" aria-label="Monthly plans after the pilot"><p className="ladder-title">After the pilot, if you want to continue</p><div className="addons"><div><span>Start</span><b>$750/mo</b></div><div><span>Full month, everything listed here</span><b>$1,500/mo</b></div><div><span>Additional source asset</span><b>+$950</b></div></div><p className="ladder-note">Founding rate: $900/month for the first three monthly clients.</p></div></div>
-        <div className="price-card"><div className="price-head"><span><small>Afterword pilot</small><b>One episode, one campaign</b></span><strong>$500<small> once</small></strong></div><ul>{priceItems.map(item => <li key={item}><Check size={18} />{item}</li>)}</ul><Link className="button button-primary button-full" href="/apply">Start with a $500 pilot</Link><p>Money back if you wouldn&apos;t publish it · review link within 48 hours of complete intake.</p></div>
+      <section className="pricing pricing-calm" id="pricing" aria-labelledby="pricing-title"><div className="container pricing-grid">
+        <div className="price-card"><div className="price-head"><span><small>Afterword pilot</small><b>One episode, one campaign</b></span><strong>$500<small> once</small></strong></div><ul>{priceItems.map(item => <li key={item}><Check size={18} />{item}</li>)}</ul><Link className="button button-primary button-full" href="/apply">Start with a $500 pilot</Link><p>No sales call. Apply with a link to the episode.</p></div>
+        <div className="pricing-copy"><h2 id="pricing-title">Start with one episode. Stay if it works.</h2><p>The pilot is your first campaign, built from an episode you have already recorded. The scope is fixed, so there are no hours to track and nothing to negotiate. Anything outside it, I quote before I start.</p><div className="ladder" aria-label="After the pilot"><p className="ladder-title">After the pilot</p><p>If it works, we continue month by month, one recording at a time. I agree the monthly plan with you once you have seen the pilot. No long-term contract.</p></div></div>
       </div></section>
 
-      <section className="faq-section container"><div><p className="section-label">Before you apply</p><h2>Questions we get asked</h2></div><div className="faq-list">
-        <details><summary>Do we need a sales call?</summary><p>No. Apply with a source link and your commercial context. We reply by email with the campaign direction, you pay $500 for the pilot, and we build your first campaign. If you want to continue after that, you start a monthly plan by card, without a meeting.</p></details>
+      <section className="faq-section container"><div><h2>Questions I get asked</h2></div><div className="faq-list">
+        <details><summary>Do we need a sales call?</summary><p>No. Apply with a source link and your commercial context. I reply by email with the campaign direction, you pay $500 for the pilot, and I build your first campaign. If you want to continue after that, you start a monthly plan by card, without a meeting.</p></details>
         <details><summary>What counts as a source asset?</summary><p>A recorded podcast episode, webinar, workshop, keynote, interview, or presentation with enough original expertise to develop a useful point of view.</p></details>
-        <details><summary>Does AI write everything?</summary><p>Automation handles transcription, extraction, first drafts, consistency checks, and production. Your editor remains responsible for the narrative, factual flags, and final quality.</p></details>
-        <details><summary>Do you make video?</summary><p>Yes. Every month includes short animated clips of your key figure and strongest line, in your brand and sized for LinkedIn. If you send the video or audio file, we also cut captioned clips of the speaker, with every quote checked against the recording.</p></details>
-        <details><summary>Can you match our brand?</summary><p>Yes. We establish a reusable profile from your website, brand files, approved examples, tone, and the decisions you make during review.</p></details>
-        <details><summary>What if we don&apos;t like the first campaign?</summary><p>Then you get your money back. The pilot is built from a recording you already have. If you would not publish it, we refund the $500 and part ways.</p></details>
+        <details><summary>Does AI write everything?</summary><p>Automation handles transcription, extraction, first drafts, consistency checks, and production. I stay responsible for the narrative, factual flags, and final quality.</p></details>
+        <details><summary>Do you make video?</summary><p>Yes. Every month includes short animated clips of your key figure and strongest line, in your brand and sized for LinkedIn. If you send the video or audio file, I also cut captioned clips of the speaker, with every quote checked against the recording.</p></details>
+        <details><summary>Can you match our brand?</summary><p>Yes. I build a reusable profile from your website, brand files, approved examples, tone, and the decisions you make during review.</p></details>
+        <details><summary>What if we don&apos;t like the first campaign?</summary><p>Then you get your money back. The pilot is built from a recording you already have. If you would not publish it, I refund the $500 and we part ways.</p></details>
         <details><summary>Is this a long-term contract?</summary><p>No. It is a monthly service. The deliberately fixed scope makes it easy to continue when it is useful and stop when it is not.</p></details>
       </div></section>
 
-      <section className="final-cta paper-two"><h2>Send us a recording and we&apos;ll tell you what we&apos;d make of it</h2><p>A public link and your website are enough. Within a day you get an email with the guide we would build from it and a straight answer on fit.</p><Link className="button button-primary" href="/apply">Start with a $500 pilot</Link></section>
+      <section className="final-cta paper-two"><h2>Send me a recording and I&apos;ll tell you what I&apos;d make of it</h2><p>A public link and your website are enough. Within a day you get an email from me with the guide I would build from it and a straight answer on fit.</p><Link className="button button-primary" href="/apply">Start with a $500 pilot</Link></section>
       <SiteFooter />
     </main>
   );

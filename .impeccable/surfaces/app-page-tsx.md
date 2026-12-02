@@ -19,7 +19,7 @@ STORY: The visitor sees their own medium (a transcript) treated with care, watch
 
 FIRST VIEWPORT: Nav across the top (wordmark, How it works, Sample month, Pricing, green "Start with a $500 pilot"). Left two-thirds: two-line Caslon headline "We listen to every minute. You keep the best ones.", lede, the podcast input with green "Find my best episodes", then editor signature (real portrait) and the pilot line. Lower band, full width: transcript card (left, ~47%) with the 14:32 line underlined in green; "This line becomes…" card (right) holding a guide cover and a post built from that line.
 
-FORM: Editor-led comp (lugn-3-redaktoren.png) leading a scroll story into the guide spread (lugn-1) and month plan (lugn-2). seed: none (pinned) — user: "extremt långt från vår nuvarande lugna branding"; "Håller med dig, skitsnyggt. Gillar visserligen skiss 1 också med uppslaget".
+FORM: A whole surface inside an established world (the incumbent calm Afterword brand); editor-led comp (lugn-3-redaktoren.png) leading a scroll story into the guide spread (lugn-1) and month plan (lugn-2), the user's pick after rejecting the rolled replacement world. seed:8ec87e2195862c5e
 
 Signature interaction: on scroll, the underlined line travels from the transcript into the guide cover and post; the podcast tool returns a ranked list of the visitor's five strongest episodes in place. Motion grammar: slow fades and one underline draw, all disabled under reduced motion.
 
