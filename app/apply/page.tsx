@@ -4,8 +4,8 @@ import { SubpageNav } from '../site-chrome';
 import { ApplicationForm } from './application-form';
 
 export const metadata: Metadata = {
-  title: 'Apply for Afterword Monthly',
-  description: 'Share one expert source and apply for a founding Afterword Monthly membership.',
+  title: 'Start an Afterword pilot',
+  description: 'Share one podcast episode or recording and start a $500 Afterword pilot, with your money back if you would not publish it.',
 };
 
 export default function ApplyPage() {
@@ -17,19 +17,21 @@ export default function ApplyPage() {
           <p className="section-label">Async application · no calendar link</p>
           <h1>Start without a sales call. We&apos;ll find the campaign.</h1>
           <p>
-            Give us the commercial context and one piece of expert material. Within 24 hours,
+            Give us the commercial context and one podcast episode or other recording. Within 24 hours,
             we reply by email with the angle we would develop and a clear fit decision. If it
-            fits, we build your first campaign before you pay anything.
+            fits, you pay $500 for the pilot and we build your first campaign. Money back if you
+            wouldn&apos;t publish it.
           </p>
           <div className="apply-summary">
-            <span>Afterword Monthly</span>
-            <strong>$1,500/month</strong>
+            <span>Afterword pilot</span>
+            <strong>$500, once</strong>
             <ul>
-              <li>One source asset up to 75 minutes</li>
+              <li>One podcast episode or other recording, up to 75 minutes</li>
               <li>Designed guide, 8 posts with visuals, a carousel and motion clips</li>
               <li>3 emails and landing-page copy</li>
               <li>First delivery within 48 hours of complete intake</li>
               <li>One consolidated revision round</li>
+              <li>Money back if you wouldn&apos;t publish it</li>
               <li>No discovery or sales meeting required</li>
             </ul>
           </div>

@@ -1,0 +1,9 @@
+{
+  "prompt": "The same open softbound book as the reference image, photographed almost straight-on from slightly above, lying open on a warm off-white paper surface (#f6f2e9) that fills the whole background edge to edge. Both pages completely blank: no text, no headings, no picture, no tag, no lines, nothing printed. Keep the real physical object: a visible stacked page block on both outer edges, gentle page curvature rising toward the gutter, a soft gutter shadow down the centre fold, faint paper grain, warm cream page colour, soft natural daylight from above, a long soft contact shadow under the book. The two page areas are large, calm and evenly lit so text can be set on them later. Photographic, quiet, premium print-studio feel. Landscape, the book filling about 94% of the width, centred.",
+  "createdAt": "2026-12-02T20:47:42.852Z",
+  "tool": "higgsfield",
+  "model": "gpt_image_2_6",
+  "job_id": "1cb47922-d6ff-422f-8baf-cf3946b2eacb",
+  "reference": ".impeccable/build/plates/spread-crop.png (crop of .impeccable/mocks/lugn-1-guiden.png)",
+  "region": "guide-spread (section comp lugn-1)"
+}

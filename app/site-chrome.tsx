@@ -11,17 +11,17 @@ export function Wordmark() {
 
 export function MainNav() {
   return (
-    <nav className="site-nav container">
-      <Wordmark />
-      <div className="nav-links" aria-label="Primary navigation">
-        <a href="#how">How it works</a>
-        <a href="#output">What you get</a>
-        <Link href="/sample">Sample month</Link>
-        <Link href="/review">How review works</Link>
-        <a href="#pricing">Pricing</a>
-        <Link className="button button-small button-primary" href="/apply">Apply</Link>
-      </div>
-    </nav>
+    <header className="site-header">
+      <nav className="site-nav container wide" aria-label="Primary navigation">
+        <Wordmark />
+        <div className="nav-links">
+          <a href="#how">How it works</a>
+          <Link href="/sample">Sample month</Link>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <Link className="button button-small button-primary nav-cta" href="/apply">Start with a $500 pilot</Link>
+      </nav>
+    </header>
   );
 }
 

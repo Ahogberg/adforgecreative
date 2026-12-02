@@ -1,0 +1,71 @@
+# Product
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+
+web
+
+## Users
+
+Primary: founders and partners of small, founder-led US advisory firms (about 5–50 people) with no marketing team or agency: fractional CFOs, exit-planning and M&A advisors, RevOps and sales consultancies, and increasingly financial advisors (RIAs) and small law firms. They host their own podcast or appear as guests on others'.
+
+Situation: they arrive from a short, personal cold email or a partner referral that names one of their own episodes. They are busy, sceptical of agencies and new to Afterword. The job on the site is to decide whether to trust Afterword with one episode for a $500 pilot, without a sales call.
+
+Secondary: partners (networks and accelerators for fractional CFOs and exit planners, podcast producers) who would refer clients.
+
+## Product Purpose
+
+Afterword turns expertise the firm has already recorded, mainly podcast episodes, into a tailored campaign that brings in conversations with business owners. One episode becomes a branded guide, a hosted guide page with a form and booking link, LinkedIn posts, an email sequence, motion clips and, when the client supplies video, captioned speaker clips, held together by a strategy for the firm's archive.
+
+Success for the client: they feel they have received a strategy that holds, a considered plan for what their back catalogue becomes, not loose deliverables. Measured outcomes are downloads, leads and booked calls.
+
+Success for Afterword: paid $500 pilots that convert to monthly subscriptions.
+
+## Positioning
+
+- Built from the firm's own recorded words, not new content: every quote and number is checked against the recording.
+- Tailored before purchase: the prospect sees a guide made from their own episode, in their own brand, and a map of the five archive episodes worth turning into guides.
+- Live, not a folder of files: the guide page is hosted by Afterword and goes live within 48 hours, so the client never needs to hand over passwords. The client gets a note for the first download and a 30-day report with leads, downloads, booking clicks and the next episodes to make.
+- Editor-led: Andreas, the founder, is the named editor who approves every delivery and takes few clients at a time.
+
+## Operating Context
+
+- Sales path: cold email (no link in the first message) or partner referral → reply → free sample guide and private guide page → $500 pilot paid via Stripe → full package live within 48 hours → subscription offered about ten days after delivery.
+- No sales calls; questions are handled by email.
+- The client reviews in a view-only review link; downloads unlock on payment.
+- Hosted guide pages live at afterwordmonthly.com/g/{firm}.
+
+## Capabilities and Constraints
+
+- Offer (current): $500 one-off risk-free pilot (money back if the client would not publish the guide), credited against a subscription taken within 14 days. Subscription list price about $1,500/month. A start tier (about $750/month) and a founding rate ($900/month for three months for the first three clients) are proposals, not decided.
+- Source: podcast episodes first; webinars and other recordings are accepted.
+- Package today: guide (PDF), hosted guide page, LinkedIn posts, email sequence, carousel, motion clips (animated key figure and strongest line), captioned speaker clips when a video file is supplied, editorial brief, 30-day plan and archive map.
+- Open: whether the package includes a produced short film (60–90 s) as the main video. Not decided; do not promise it until it is.
+- Language: English; US audience.
+- Existing stack: Next.js (App Router) on Vercel, repo Ahogberg/adforgecreative. Production engine adforge-render on Railway.
+
+## Brand Commitments
+
+- Name: Afterword (product name Afterword Monthly), site afterwordmonthly.com.
+- Andreas Högberg is the named founder and editor; the site carries his portrait and a signed founder note. Small on purpose: few clients, every word read before it goes out.
+- Voice: plain, calm, specific, no hype; claims only what can be shown.
+
+## Evidence on Hand
+
+- Founder portrait: public/editor-portrait.webp. Founder note on the home page.
+- A clearly fictional sample campaign on /sample.
+- Real sample guides exist for prospects (Willow Virtual CFO, Keep What You Earn, Marsh Creek Advisors, Baker CFO Advisory, AgencyCFO), but they were made unsolicited: they must not be shown publicly without each firm's permission.
+- No clients, testimonials, logos, case studies or results yet. Do not invent any.
+
+## Product Principles
+
+1. The client's own words are the material; nothing is claimed that is not in the recording.
+2. Show, don't describe: the strongest proof is a guide made from the visitor's own episode.
+3. Strategy over deliverables: every piece serves one argument and a plan for the archive.
+4. No friction and no access: no sales call, no passwords, live within 48 hours.
+5. A person stands behind it: one named editor, few clients, nothing shipped that he would not publish.
+
+## Accessibility & Inclusion
+
+Visitors are typically older, busy professionals on desktop and phone: body text and small text must meet WCAG AA contrast (4.5:1), and motion must respect reduced-motion preferences.
