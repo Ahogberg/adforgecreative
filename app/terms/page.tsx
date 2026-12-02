@@ -48,7 +48,7 @@ export default function TermsPage() {
         <section>
           <h2>Price and payment</h2>
           <p>You start with a pilot: one campaign built from one recording you already have, for US$500, paid in advance through our payment provider. We start production once the payment and complete intake have been received, and send the review link within 48 hours. If you would not publish the campaign, tell us and we refund the US$500 in full; the campaign then stays ours, so please do not publish or reuse it. The pilot is offered once per firm, to firms we accept.</p>
-          <p>After the pilot you can continue on a monthly plan: Start at US$750 per month, or the full month described above at US$1,500 per month. The first three monthly clients pay a founding rate of US$900 per month, which stays the same for as long as the plan continues without a break. Monthly plans are billed in advance each month, and production for a month starts once that month’s payment has been received.</p>
+          <p>After the pilot you can continue on a monthly plan. Its scope and price are agreed with you in writing before anything is billed. Monthly plans are billed in advance each month, and production for a month starts once that month’s payment has been received.</p>
           <p>Prices exclude any taxes that apply to you, such as VAT or sales tax, which are added where required.</p>
         </section>
 
