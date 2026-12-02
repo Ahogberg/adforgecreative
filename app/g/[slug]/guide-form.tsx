@@ -2,9 +2,9 @@
 
 import { useState, type SyntheticEvent } from 'react';
 
-type Props = { slug: string; bookingUrl: string; bookingLabel: string; clientName: string; preview: boolean };
+type Props = { slug: string; bookingLabel: string; clientName: string; preview: boolean };
 
-export function GuideForm({ slug, bookingUrl, bookingLabel, clientName, preview }: Props) {
+export function GuideForm({ slug, bookingLabel, clientName, preview }: Props) {
   const [state, setState] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
   const [message, setMessage] = useState('');
   const [downloadUrl, setDownloadUrl] = useState('');
@@ -37,7 +37,7 @@ export function GuideForm({ slug, bookingUrl, bookingLabel, clientName, preview 
         )}
         <div className="hg-next">
           <p>Want to score your own expansion with {clientName}?</p>
-          <a className="hg-button hg-button-outline" href={bookingUrl}>{bookingLabel}</a>
+          <a className="hg-button hg-button-outline" href={`/api/g/${slug}/book`}>{bookingLabel}</a>
         </div>
       </div>
     );

@@ -44,7 +44,7 @@ export default async function HostedGuidePage({ params }: { params: Promise<{ sl
 
       <header className="hg-top hg-wrap">
         <a className="hg-client" href={client.website}>{client.name}</a>
-        <a className="hg-toplink" href={client.bookingUrl}>{client.bookingLabel} →</a>
+        <a className="hg-toplink" href={`/api/g/${guide.slug}/book`}>{client.bookingLabel} →</a>
       </header>
 
       <section className="hg-hero hg-wrap">
@@ -58,7 +58,6 @@ export default async function HostedGuidePage({ params }: { params: Promise<{ sl
           </p>
           <GuideForm
             slug={guide.slug}
-            bookingUrl={client.bookingUrl}
             bookingLabel={client.bookingLabel}
             clientName={client.name}
             preview={preview}
@@ -103,7 +102,7 @@ export default async function HostedGuidePage({ params }: { params: Promise<{ sl
       <section className="hg-cta hg-wrap">
         <h2>Get the scorecard before you sign the lease.</h2>
         <a className="hg-button" href="#top">Get the free guide</a>
-        <p>Already weighing a second location? <a href={client.bookingUrl}>{client.bookingLabel}</a>.</p>
+        <p>Already weighing a second location? <a href={`/api/g/${guide.slug}/book`}>{client.bookingLabel}</a>.</p>
       </section>
 
       <footer className="hg-foot hg-wrap">

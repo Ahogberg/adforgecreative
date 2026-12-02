@@ -7,6 +7,8 @@ export type HostedGuide = {
   /** preview: built before the client said yes. Not indexed, labelled as a preview,
    *  and leads go to Afterword instead of the client. live: the client's own page. */
   status: 'preview' | 'live';
+  /** Date the page went live for the client (YYYY-MM-DD). Reports go out every 30 days from here. */
+  liveSince?: string;
   client: {
     name: string;
     website: string;
@@ -37,6 +39,8 @@ export type HostedGuide = {
     quote: { text: string; by: string };
     audience: string;
   };
+  /** Episodes from the client's archive to suggest as the next guide, in the 30-day report. */
+  nextEpisodes: { title: string; why: string }[];
 };
 
 const willow: HostedGuide = {
@@ -85,6 +89,11 @@ const willow: HostedGuide = {
     },
     audience: 'For owners of growing service businesses weighing a second location.',
   },
+  nextEpisodes: [
+    { title: '#181: How to Fire a Client: The Math and Mess Behind Client Profitability', why: 'Puts numbers on a gut-feel decision, which makes for a memorable guide.' },
+    { title: '#183: Improving Profitability: How to Improve Profit Margins without Working More', why: 'A clear argument that margin beats volume, with levers owners can apply.' },
+    { title: '#169: How to Do a Business Health Check', why: 'Already a checklist; turns naturally into a self-assessment.' },
+  ],
 };
 
 export const hostedGuides: Record<string, HostedGuide> = { willow };
