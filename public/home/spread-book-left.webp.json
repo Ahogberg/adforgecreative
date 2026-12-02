@@ -1,0 +1,4 @@
+{
+  "prompt": "Derived asset: ffmpeg crop=1100:868:0:0 of public/home/spread-book.webp (the approved open-book plate; its generation prompt is embedded in that file and in spread-book.webp.json). Used as the single-page book ground for the guide spread on screens <=900px.",
+  "createdAt": "2026-12-02T21:05:05.554Z"
+}

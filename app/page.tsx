@@ -53,13 +53,15 @@ export default function Home() {
       {/* 1 — The editor's desk: one line from a recording becomes everything else. */}
       <section className="desk container wide" aria-labelledby="desk-title">
         <div className="desk-intro">
-          <h1 id="desk-title">We listen to every minute.<br />You keep the best ones.</h1>
+          <h1 id="desk-title"><span className="h1-line">We listen to every minute.</span> <span className="h1-line">You keep the best ones.</span></h1>
           <p className="desk-lede">Afterword turns one podcast episode from your US advisory firm into a tailored month of content in your own words. I listen to every minute and pick the lines worth keeping.</p>
           <PodcastFinder />
           <div className="desk-sign">
             <img src="/home/portrait.webp" alt="Andreas Högberg" width="64" height="64" />
-            <span className="desk-signature">Edited by Andreas Högberg</span>
-            <span className="desk-pilot">Start with a $500 pilot. Money back if you wouldn&apos;t publish it.</span>
+            <span className="desk-sign-text">
+              <span className="desk-signature">Edited by Andreas Högberg</span>
+              <span className="desk-pilot">Start with a $500 pilot. <span className="nowrap">Money back if you wouldn&apos;t publish it.</span></span>
+            </span>
           </div>
         </div>
 
@@ -118,7 +120,7 @@ export default function Home() {
         <Reveal className="container wide">
           <div className="story-head">
             <h2 id="guide-title">Your best episode, made into something your clients keep.</h2>
-            <p>Every month starts with one recording. I find the argument in it and set it as a designed 8–16 page guide in your brand, with every quote checked against the minute it was said.</p>
+            <p>Every month starts with one recording. I find the argument in it and set it as a designed <span className="nowrap">8–16&nbsp;page</span> guide in your brand, with every quote checked against the minute it was said.</p>
           </div>
           <div className="spread spread-book" role="img" aria-label="Sample guide spread: Why buyers walk away, from The Exit Room episode 42">
             <div className="spread-page spread-left">

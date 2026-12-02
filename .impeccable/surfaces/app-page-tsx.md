@@ -21,7 +21,7 @@ FIRST VIEWPORT: Nav across the top (wordmark, How it works, Sample month, Pricin
 
 FORM: A whole surface inside an established world (the incumbent calm Afterword brand); editor-led comp (lugn-3-redaktoren.png) leading a scroll story into the guide spread (lugn-1) and month plan (lugn-2), the user's pick after rejecting the rolled replacement world. seed:8ec87e2195862c5e
 
-Signature interaction: on scroll, the underlined line travels from the transcript into the guide cover and post; the podcast tool returns a ranked list of the visitor's five strongest episodes in place. Motion grammar: slow fades and one underline draw, all disabled under reduced motion.
+Signature interaction: the 14:32 line's green underline draws once when the transcript card scrolls into view (it rests drawn on load and is static under reduced motion), and the same line is shown already set as the guide cover and the post beside it; the podcast tool returns a ranked list of the visitor's five strongest episodes in place. Motion grammar: slow fades and one underline draw, all disabled under reduced motion.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 

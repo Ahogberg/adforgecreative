@@ -515,7 +515,7 @@ h2 { margin: 0; font-size: clamp(36px, 3.8vw, 56px); line-height: 1.08; letter-s
 .spread::after { content: ''; position: absolute; top: 0; bottom: 0; left: 50%; width: 60px; transform: translateX(-50%); background: linear-gradient(90deg, transparent, rgba(60, 50, 30, .10) 46%, rgba(60, 50, 30, .16) 50%, rgba(60, 50, 30, .10) 54%, transparent); pointer-events: none; }
 .spread-page { padding: clamp(24px, 3vw, 48px); display: flex; flex-direction: column; min-width: 0; }
 .spread-running { padding-bottom: 12px; margin-bottom: clamp(20px, 2.6vw, 40px); display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(28, 27, 24, .2); color: var(--ink-3); font: italic 400 14px var(--font-display), Georgia, serif; }
-.spread-title { margin: 0; font: 400 clamp(40px, 4.6vw, 76px)/1 var(--font-display), Georgia, serif; letter-spacing: -.02em; }
+.spread-title { margin: 0; font: 400 clamp(40px, 4.6vw, 76px)/1.08 var(--font-display), Georgia, serif; letter-spacing: -.02em; }
 .spread-sub { max-width: 36ch; margin: 18px 0 28px; color: var(--ink-3); font: italic 400 clamp(16px, 1.3vw, 19px)/1.5 var(--font-display), Georgia, serif; }
 .spread-left img { max-width: none; display: block; width: calc(100% + 2 * clamp(24px, 3vw, 48px)); margin: auto calc(-1 * clamp(24px, 3vw, 48px)) calc(-1 * clamp(24px, 3vw, 48px)); aspect-ratio: 16 / 7; object-fit: cover; object-position: bottom; }
 .spread-right blockquote { margin: 0 0 clamp(28px, 3vw, 48px); padding-left: 22px; border-left: 3px solid var(--forest); }
@@ -615,8 +615,8 @@ h2 { margin: 0; font-size: clamp(36px, 3.8vw, 56px); line-height: 1.08; letter-s
 }
 @media (max-width: 600px) { .pricing-calm .pricing-grid { padding-block: 56px; } }
 @media (max-width: 420px) {
-  .desk h1 { font-size: 33px; line-height: 1.04; text-wrap: balance; }
-  .desk-lede { font-size: 16px; margin: 10px 0 14px; }
+  .desk h1 { font-size: 28px; line-height: 1.1; letter-spacing: -.02em; }
+  .desk-lede { font-size: 15px; line-height: 1.45; margin: 8px 0 12px; }
 }
 .pricing.pricing-calm .pricing-grid .price-card > p { max-width: none; margin: 16px 0 0; color: var(--muted-2); font-size: 13px; }
 @media (max-width: 600px) {
@@ -625,4 +625,28 @@ h2 { margin: 0; font-size: clamp(36px, 3.8vw, 56px); line-height: 1.08; letter-s
   .mini-post-body, .mini-post-actions, .mini-cover-sub { display: none; }
   .desk-card-head { margin-bottom: 6px; }
   .desk-sign img { width: 44px; height: 44px; }
+}
+
+/* Headline: two sentence units; the line break falls between sentences. */
+.desk h1 .h1-line { display: block; }
+.nowrap { white-space: nowrap; }
+.desk-sign-text { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+@media (max-width: 600px) {
+  /* Compact signature row: portrait beside the name and the pilot line. */
+  .desk-sign { flex-wrap: nowrap; gap: 12px; margin-top: 12px; }
+  .desk-sign img { width: 40px; height: 40px; flex: none; }
+  .desk-sign-text { display: grid; gap: 2px; }
+  .desk-signature { font-size: 15px; line-height: 1.2; }
+  .desk-pilot { font-size: 12.5px; line-height: 1.35; }
+  .desk { padding-top: 16px; }
+  .desk-cards { margin-top: 10px; }
+  .finder-form { gap: 8px; }
+  .finder-field input, .finder-button { min-height: 44px; }
+}
+@media (max-width: 900px) {
+  /* Book material on narrow screens: each page sits on its own half of the photographed spread. */
+  .spread.spread-book { background: none; border: 0; box-shadow: none; display: grid; gap: 18px; }
+  .spread-book .spread-left { background: url('/home/spread-book-left.webp') center / 100% 100% no-repeat; padding: 10% 10% 15% 14%; }
+  .spread-book .spread-right { background: url('/home/spread-book-right.webp') center / 100% 100% no-repeat; padding: 10% 16% 17% 10%; border-top: 0; }
+  .spread-book .spread-left img { width: 100%; margin: auto 0 0; border-radius: 2px; }
 }
