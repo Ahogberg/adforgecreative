@@ -201,11 +201,11 @@ export default function Home() {
         <details><summary>Does AI write everything?</summary><p>Automation handles transcription, extraction, first drafts, consistency checks, and production. I stay responsible for the narrative, factual flags, and final quality.</p></details>
         <details><summary>Do you make video?</summary><p>Yes. Every month includes short animated clips of your key figure and strongest line, in your brand and sized for LinkedIn. If you send the video or audio file, I also cut captioned clips of the speaker, with every quote checked against the recording.</p></details>
         <details><summary>Can you match our brand?</summary><p>Yes. I build a reusable profile from your website, brand files, approved examples, tone, and the decisions you make during review.</p></details>
-        <details><summary>What if we don&apos;t like the first campaign?</summary><p>Then you get your money back. The pilot is built from a recording you already have. If you would not publish it, I refund the $500 and we part ways.</p></details>
+        <details><summary>What if we don’t like the first campaign?</summary><p>Then you get your money back. The pilot is built from a recording you already have. If you would not publish it, I refund the $500 and we part ways.</p></details>
         <details><summary>Is this a long-term contract?</summary><p>No. It is a monthly service. The deliberately fixed scope makes it easy to continue when it is useful and stop when it is not.</p></details>
       </div></section>
 
-      <section className="final-cta paper-two"><h2>Send me a recording and I&apos;ll tell you what I&apos;d make of it</h2><p>A public link and your website are enough. Within a day you get an email from me with the guide I would build from it and a straight answer on fit.</p><Link className="button button-primary" href="/apply">Start with a $500 pilot</Link></section>
+      <section className="final-cta paper-two"><h2>Send me a recording and I’ll tell you what I’d make of it</h2><p>A public link and your website are enough. Within a day you get an email from me with the guide I would build from it and a straight answer on fit.</p><Link className="button button-primary" href="/apply">Start with a $500 pilot</Link></section>
       <SiteFooter />
     </main>
   );
