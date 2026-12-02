@@ -57,7 +57,7 @@ export function ApplicationForm({ apiUrl, contactEmail }: { apiUrl: string; cont
         <label>Company website<input name="website" type="url" required placeholder="https://company.com" /></label>
       </div>
       <div className="field-grid two">
-        <label>Source type<select name="sourceType" defaultValue="webinar"><option value="webinar">Webinar</option><option value="podcast">Podcast</option><option value="workshop">Workshop</option><option value="keynote">Keynote</option><option value="interview">Interview</option><option value="presentation">Presentation</option></select></label>
+        <label>Source type<select name="sourceType" defaultValue="podcast"><option value="podcast">Podcast episode</option><option value="webinar">Webinar</option><option value="workshop">Workshop</option><option value="keynote">Keynote</option><option value="interview">Interview</option><option value="presentation">Presentation</option></select></label>
         <label>Public source URL<input name="sourceUrl" type="url" placeholder="https://..." /></label>
       </div>
       <label>Who should this campaign help?<textarea name="audience" required minLength={3} placeholder="Operations leaders at 50–500 person professional-services firms" /></label>
@@ -67,7 +67,7 @@ export function ApplicationForm({ apiUrl, contactEmail }: { apiUrl: string; cont
       <label>Who is the expert in the recording? <small>Optional</small><input name="expertName" placeholder="Maya Chen, Managing Partner" /></label>
       <label>Three of their own LinkedIn posts <small>Optional, but the best way to get their voice right</small><textarea name="voiceExamples" rows={6} placeholder={'Paste posts they wrote themselves.\n---\nSeparate posts with a line of three dashes.'} /></label>
       <label>Voice notes <small>Optional</small><textarea name="toneNotes" placeholder="Direct, evidence-led, warm; avoid hype" /></label>
-      <label className="form-confirm"><input name="priceConfirmed" type="checkbox" required /><span>I understand the founding membership is $1,500/month. This application does not take payment. <a href="/terms" target="_blank" rel="noreferrer">Read the terms</a>.</span></label>
+      <label className="form-confirm"><input name="priceConfirmed" type="checkbox" required /><span>I&apos;m applying for a $500 pilot, with my money back if I wouldn&apos;t publish it. This application does not take payment. <a href="/terms" target="_blank" rel="noreferrer">Read the terms</a>.</span></label>
       <input type="hidden" name="primaryColor" value="#1F4D3A" />
       <button className="button button-primary form-submit" disabled={state === 'sending'}>
         {state === 'sending' ? 'Sending…' : apiUrl ? 'Send application' : 'Open email application'}
@@ -93,7 +93,7 @@ function mailtoLink(contactEmail: string, data: FormData, referral: string): str
     `Preferred start: ${field(data, 'startTiming')}`,
     referral ? `Preview reference: ${referral}` : '',
   ].join('\n');
-  return `mailto:${contactEmail}?subject=${encodeURIComponent('Afterword founding membership application')}&body=${encodeURIComponent(body)}`;
+  return `mailto:${contactEmail}?subject=${encodeURIComponent('Afterword pilot application')}&body=${encodeURIComponent(body)}`;
 }
 
 function field(data: FormData, name: string): string {

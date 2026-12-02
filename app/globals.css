@@ -11,7 +11,7 @@
   --ink-2: #2f2c26;
   --ink-3: #4a463f;
   --muted: #6b665c;
-  --muted-2: #8a847a;
+  --muted-2: #6e695f;
   --forest: #1f4d3a;
   --forest-hover: #17392b;
   --forest-tint: #e4ece5;
@@ -57,8 +57,6 @@ h2 { margin: 0; font-size: clamp(36px, 3.8vw, 56px); line-height: 1.08; letter-s
 .button-full { width: 100%; }
 
 .hero { padding-top: 72px; padding-bottom: 104px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(320px, .75fr); gap: clamp(40px, 6vw, 96px); align-items: center; }
-.availability { margin: 0 0 28px; color: var(--muted); font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 10px; }
-.availability i { width: 7px; height: 7px; border-radius: 50%; background: var(--forest); box-shadow: 0 0 0 5px var(--forest-tint); }
 .lede { max-width: 580px; margin: 32px 0 36px; color: var(--ink-3); font-size: clamp(17px, 1.3vw, 20px); line-height: 1.6; }
 .button-row { display: flex; flex-wrap: wrap; gap: 12px; }
 .fineprint { margin: 20px 0 0; color: var(--muted-2); font-size: 13px; }
@@ -330,6 +328,7 @@ h2 { margin: 0; font-size: clamp(36px, 3.8vw, 56px); line-height: 1.08; letter-s
   .sticky, .apply-copy, .thankyou-copy { position: static; }
   .price-card { max-width: 680px; }
   .founder-note > div { grid-template-columns: 1fr; }
+  .section-heading { grid-template-columns: 1fr; gap: 20px; }
 }
 
 @media (max-width: 700px) {
@@ -402,11 +401,14 @@ h2 { margin: 0; font-size: clamp(36px, 3.8vw, 56px); line-height: 1.08; letter-s
 .output-shot img { position: absolute; inset: 0; margin: auto; width: auto; height: auto; max-width: calc(100% - 28px); max-height: calc(100% - 28px); border-radius: 2px; box-shadow: 0 10px 24px rgba(60, 50, 30, .16); }
 .output-shot.is-video::after { content: ''; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: rgba(246, 242, 234, .92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='%231c1b18'/%3E%3C/svg%3E") center / 22px no-repeat; box-shadow: 0 6px 16px rgba(0,0,0,.2); }
 
-.risk-free, .founding-note { max-width: 470px; margin-top: 28px; padding: 20px 22px; border: 1px solid rgba(246, 242, 234, .22); border-radius: 4px; }
-.risk-free { background: rgba(246, 242, 234, .08); border-color: rgba(246, 242, 234, .4); }
-.risk-free strong, .founding-note strong { display: block; color: var(--paper); font-size: 16px; }
-.risk-free p, .founding-note p { margin: 8px 0 0; color: #d5e3da; font-size: 15px; line-height: 1.6; }
-.founding-note { border-style: dashed; }
+.risk-free { max-width: 470px; margin-top: 28px; padding: 20px 22px; background: rgba(246, 242, 234, .08); border: 1px solid rgba(246, 242, 234, .4); border-radius: 4px; }
+.risk-free strong { display: block; color: var(--paper); font-size: 16px; }
+.risk-free p { margin: 8px 0 0; color: #d5e3da; font-size: 15px; line-height: 1.6; }
+.ladder { max-width: 470px; margin-top: 44px; }
+.ladder .addons { margin-top: 14px; }
+.ladder-title, .ladder-note { margin: 0; color: #d5e3da; font-size: 14px; line-height: 1.6; }
+.ladder-note { margin-top: 14px; }
+::placeholder { color: var(--muted); opacity: 1; }
 .preview-5::before { content: 'Your top five episodes\A ─────────────\A 1  Profitable but broke\A 2  The 90-day invoice check\A 3  What a buyer looks for\A 4  The first no\A 5  Pricing the next year'; white-space: pre; width: 86%; padding: 14px; background: var(--card); color: var(--ink-3); border: 1px solid var(--rule); font: 9px/1.9 var(--font-sans); text-align: left; }
 .spread-grid.two-up { grid-template-columns: repeat(2, minmax(0, 360px)); margin-top: 40px; }
 @media (max-width: 900px) { .spread-grid.two-up { grid-template-columns: 1fr; } }

@@ -4,7 +4,7 @@ import { brand } from '@/lib/brand';
 
 export const metadata: Metadata = {
   title: 'Terms — Afterword',
-  description: 'The terms for an Afterword Monthly membership: scope, delivery, payment, cancellation and ownership.',
+  description: 'The terms for the Afterword pilot and monthly plans: scope, delivery, payment, cancellation and ownership.',
 };
 
 export default function TermsPage() {
@@ -29,7 +29,7 @@ export default function TermsPage() {
 
         <section>
           <h2>What each month includes</h2>
-          <p>Each month, you send one recording you own or have the right to use: a webinar, podcast episode, workshop or talk. From it we produce one campaign:</p>
+          <p>Each month, you send one recording you own or have the right to use: a podcast episode, webinar, workshop or talk. From it we produce one campaign:</p>
           <ul>
             <li>A designed guide (typically 8–16 pages) as a PDF.</li>
             <li>Eight LinkedIn posts, each with a visual, and a LinkedIn carousel.</li>
@@ -47,14 +47,14 @@ export default function TermsPage() {
 
         <section>
           <h2>Price and payment</h2>
-          <p>Your first campaign comes before any payment. We build it from a recording you already have and send you the review link. If you decide to continue, your membership starts and the first month is billed then; if you do not, you owe nothing, and the first campaign stays ours: please do not publish or reuse it. This first campaign is offered once per firm, to firms we accept.</p>
-          <p>The founding membership is US$1,500 per month, billed in advance each month through our payment provider. The founding rate stays the same for as long as your membership continues without a break. After the first campaign, production for a month starts once that month’s payment has been received.</p>
+          <p>You start with a pilot: one campaign built from one recording you already have, for US$500, paid in advance through our payment provider. We start production once the payment and complete intake have been received, and send the review link within 48 hours. If you would not publish the campaign, tell us and we refund the US$500 in full; the campaign then stays ours, so please do not publish or reuse it. The pilot is offered once per firm, to firms we accept.</p>
+          <p>After the pilot you can continue on a monthly plan: Start at US$750 per month, or the full month described above at US$1,500 per month. The first three monthly clients pay a founding rate of US$900 per month, which stays the same for as long as the plan continues without a break. Monthly plans are billed in advance each month, and production for a month starts once that month’s payment has been received.</p>
           <p>Prices exclude any taxes that apply to you, such as VAT or sales tax, which are added where required.</p>
         </section>
 
         <section>
           <h2>Cancelling</h2>
-          <p>There is no minimum term. You can cancel at any time by email; the cancellation takes effect at the end of the month you have paid for, and you are not charged again. Paid months are not refunded once the review link for that month has been sent. If we cannot deliver a month you have paid for, we refund that month in full.</p>
+          <p>There is no minimum term. You can cancel at any time by email; the cancellation takes effect at the end of the month you have paid for, and you are not charged again. Apart from the pilot guarantee above, paid months are not refunded once the review link for that month has been sent. If we cannot deliver a month you have paid for, we refund that month in full.</p>
           <p>We may end the membership with 30 days’ notice, or immediately if payment fails and is not resolved within 14 days, or if a recording would require us to publish unlawful or misleading content.</p>
         </section>
 

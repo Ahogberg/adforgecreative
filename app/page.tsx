@@ -4,7 +4,7 @@ import { Check } from 'lucide-react';
 import { MainNav, SiteFooter } from './site-chrome';
 
 const steps = [
-  ['1.', 'Share the source', 'Send one webinar, podcast, workshop, keynote, or recorded interview, plus your website and commercial context.'],
+  ['1.', 'Share the source', 'Send one podcast episode, webinar, workshop, keynote, or recorded interview, plus your website and commercial context.'],
   ['2.', 'We find the argument', 'Your editor listens to the whole recording and chooses the one idea strong enough to carry a useful campaign.'],
   ['3.', 'We make the month', 'Writing, source checks, brand application, layout, and quality control happen as one managed workflow.'],
   ['4.', 'Review once, publish', 'You receive one review link. We apply one consolidated revision and deliver finished files.'],
@@ -51,18 +51,17 @@ export default function Home() {
 
       <section className="hero container" id="top">
         <div className="hero-copy">
-          <p className="availability"><i /> Three founding spots left</p>
           <h1>One expert session.<br />One month of content.</h1>
-          <p className="lede">Send us a webinar, podcast, workshop, or keynote. Two days later your editor sends back a designed guide, eight LinkedIn posts with visuals, a carousel, short motion clips, three emails and landing-page copy, in your voice and your brand, ready for one round of review.</p>
+          <p className="lede">Send us a podcast episode, webinar, workshop, or keynote. Two days later your editor sends back a designed guide, eight LinkedIn posts with visuals, a carousel, short motion clips, three emails and landing-page copy, in your voice and your brand, ready for one round of review.</p>
           <div className="button-row">
-            <Link className="button button-primary" href="/apply">Start without a sales call</Link>
+            <Link className="button button-primary" href="/apply">Start with a $500 pilot</Link>
             <Link className="button button-secondary" href="/sample">See a sample month</Link>
           </div>
-          <p className="fineprint">No sales call, no prompt writing. Your first campaign comes before you pay.</p>
+          <p className="fineprint">Money back if you wouldn&apos;t publish it. No sales call.</p>
         </div>
         <aside className="delivery-card" aria-label="Your monthly delivery">
           <div className="delivery-head"><span>What comes back</span><small>Ready in 48h</small></div>
-          <div className="source-card"><b>60&apos;</b><div><strong>Your recorded session</strong><span>Webinar, podcast, workshop, or keynote · up to 75 min</span></div></div>
+          <div className="source-card"><b>60&apos;</b><div><strong>Your recorded session</strong><span>Podcast episode, webinar, workshop, or keynote · up to 75 min</span></div></div>
           <div className="becomes"><i />becomes<i /></div>
           <ul>
             <li><span>Designed guide <small>· 8–16 pages</small></span><b>1</b></li>
@@ -73,7 +72,7 @@ export default function Home() {
             <li><span>Nurture emails</span><b>3</b></li>
             <li><span>Landing-page copy</span><b>1</b></li>
           </ul>
-          <div className="delivery-foot"><span>One consolidated revision</span><strong>$1,500<small>/month</small></strong></div>
+          <div className="delivery-foot"><span>Money back if you wouldn&apos;t publish it</span><strong>$500<small>/pilot</small></strong></div>
         </aside>
       </section>
 
@@ -97,21 +96,21 @@ export default function Home() {
       <section className="founder-note paper-two"><div className="container"><p className="section-label">A note from the founder</p><div><p>I started Afterword because I kept watching small firms give a genuinely good hour of talk to forty people, and then never use it again. The recording sat in a folder. The insight went nowhere.</p><p>This is a small service on purpose. I take a few clients, read every word before it goes out, and would rather turn down a project than hand over something I would not publish myself.</p><div className="signature"><img src="/editor-portrait.webp" alt="" width="44" height="44" /><span><strong>Andreas Högberg</strong><small>Founder and editor, Afterword</small></span></div></div></div></section>
 
       <section className="pricing" id="pricing"><div className="container pricing-grid">
-        <div><p className="section-label">Founding membership</p><h2>One plan, one price, no open-ended retainer</h2><p>One recording a month. The scope is fixed, so there are no hours to track and nothing to negotiate. Anything outside it is quoted before we start.</p><div className="risk-free"><strong>Your first campaign before you pay</strong><p>We build it from an episode or webinar you have already recorded. If you would publish it, your membership starts. If not, you owe nothing.</p></div><div className="founding-note"><strong>Why there are no client logos here</strong><p>Afterword is new, and client work is never published. We are taking three founding members, who get the founder&apos;s full attention, a rate that stays fixed while they stay, and a real say in how the service develops.</p></div><div className="addons"><div><span>Additional source asset</span><b>+$950</b></div><div><span>Publishing and integrations</span><b>Quoted</b></div></div></div>
-        <div className="price-card"><div className="price-head"><span><small>Afterword Monthly</small><b>Founding member rate</b></span><strong>$1,500<small>/ month</small></strong></div><ul>{priceItems.map(item => <li key={item}><Check size={18} />{item}</li>)}</ul><Link className="button button-primary button-full" href="/apply">Apply for a founding spot</Link><p>First campaign before you pay · review link within 48 hours of complete intake.</p></div>
+        <div><p className="section-label">Pricing</p><h2>Start with one episode. Stay if it works.</h2><p>The pilot is your first campaign, built from an episode or webinar you have already recorded. The scope is fixed, so there are no hours to track and nothing to negotiate. Anything outside it is quoted before we start.</p><div className="risk-free"><strong>Money back if you wouldn&apos;t publish it</strong><p>Pay $500, get your guide and package within 48 hours of complete intake. If you would not publish it, you get your money back.</p></div><div className="ladder" aria-label="Monthly plans after the pilot"><p className="ladder-title">After the pilot, if you want to continue</p><div className="addons"><div><span>Start</span><b>$750/mo</b></div><div><span>Full month, everything listed here</span><b>$1,500/mo</b></div><div><span>Additional source asset</span><b>+$950</b></div></div><p className="ladder-note">Founding rate: $900/month for the first three monthly clients.</p></div></div>
+        <div className="price-card"><div className="price-head"><span><small>Afterword pilot</small><b>One episode, one campaign</b></span><strong>$500<small> once</small></strong></div><ul>{priceItems.map(item => <li key={item}><Check size={18} />{item}</li>)}</ul><Link className="button button-primary button-full" href="/apply">Start with a $500 pilot</Link><p>Money back if you wouldn&apos;t publish it · review link within 48 hours of complete intake.</p></div>
       </div></section>
 
       <section className="faq-section container"><div><p className="section-label">Before you apply</p><h2>Questions we get asked</h2></div><div className="faq-list">
-        <details><summary>Do we need a sales call?</summary><p>No. Apply with a source link and your commercial context. We reply by email with the campaign direction and build your first campaign. If you would publish it, you start the membership by card, without a meeting.</p></details>
-        <details><summary>What counts as a source asset?</summary><p>A recorded webinar, podcast, workshop, keynote, interview, or presentation with enough original expertise to develop a useful point of view.</p></details>
+        <details><summary>Do we need a sales call?</summary><p>No. Apply with a source link and your commercial context. We reply by email with the campaign direction, you pay $500 for the pilot, and we build your first campaign. If you want to continue after that, you start a monthly plan by card, without a meeting.</p></details>
+        <details><summary>What counts as a source asset?</summary><p>A recorded podcast episode, webinar, workshop, keynote, interview, or presentation with enough original expertise to develop a useful point of view.</p></details>
         <details><summary>Does AI write everything?</summary><p>Automation handles transcription, extraction, first drafts, consistency checks, and production. Your editor remains responsible for the narrative, factual flags, and final quality.</p></details>
         <details><summary>Do you make video?</summary><p>Yes. Every month includes short animated clips of your key figure and strongest line, in your brand and sized for LinkedIn. If you send the video or audio file, we also cut captioned clips of the speaker, with every quote checked against the recording.</p></details>
         <details><summary>Can you match our brand?</summary><p>Yes. We establish a reusable profile from your website, brand files, approved examples, tone, and the decisions you make during review.</p></details>
-        <details><summary>What if we don&apos;t like the first campaign?</summary><p>Then you don&apos;t pay. Your first campaign is built from a recording you already have, before any payment. If you would publish it, the membership starts; if not, we part ways and you owe nothing.</p></details>
+        <details><summary>What if we don&apos;t like the first campaign?</summary><p>Then you get your money back. The pilot is built from a recording you already have. If you would not publish it, we refund the $500 and part ways.</p></details>
         <details><summary>Is this a long-term contract?</summary><p>No. It is a monthly service. The deliberately fixed scope makes it easy to continue when it is useful and stop when it is not.</p></details>
       </div></section>
 
-      <section className="final-cta paper-two"><h2>Send us a recording and we&apos;ll tell you what we&apos;d make of it</h2><p>A public link and your website are enough. Within a day you get an email with the guide we would build from it and a straight answer on fit.</p><Link className="button button-primary" href="/apply">Start without a sales call</Link></section>
+      <section className="final-cta paper-two"><h2>Send us a recording and we&apos;ll tell you what we&apos;d make of it</h2><p>A public link and your website are enough. Within a day you get an email with the guide we would build from it and a straight answer on fit.</p><Link className="button button-primary" href="/apply">Start with a $500 pilot</Link></section>
       <SiteFooter />
     </main>
   );
