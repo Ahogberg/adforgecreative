@@ -26,11 +26,11 @@ export default function ApplyPage() {
             <span>Afterword pilot</span>
             <strong>$500, once</strong>
             <ul>
-              <li>One podcast episode or other recording, up to 75 minutes</li>
+              <li>One podcast episode or other recording, up to 90 minutes</li>
               <li>Designed guide, 8 posts with visuals, a carousel and motion clips</li>
               <li>3 emails and landing-page copy</li>
-              <li>First delivery within 48 hours of complete intake</li>
-              <li>One consolidated revision round</li>
+              <li>Delivered within 72 hours of complete intake</li>
+              <li>Revisions until you would publish it</li>
               <li>Money back if you wouldn&apos;t publish it</li>
               <li>No discovery or sales meeting required</li>
             </ul>

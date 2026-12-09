@@ -4,9 +4,9 @@ The public site for Afterword Monthly: a $1,500/month productized editorial serv
 
 ## Positioning
 
-**One expert session. One month of content.**
+**Every episode you release becomes a finished campaign.**
 
-Each monthly source becomes one premium guide, eight LinkedIn posts, three nurture emails, and landing-page copy, with the first delivery within 48 hours after complete intake and one consolidated revision round.
+One request at a time, delivered within 72 hours, unlimited revisions. $1,500/month, cancel anytime, with a $500 pilot as the way in. Each episode becomes one premium guide, eight LinkedIn posts, three nurture emails, landing-page copy and clips. Fair use: recordings up to 90 minutes, one active request per membership.
 
 The site deliberately sells accountable delivery rather than access to AI. It explains source traceability, reusable brand memory, editorial QA, and finished assets as the reasons to buy instead of managing ChatGPT internally.
 

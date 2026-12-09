@@ -40,8 +40,8 @@ const plan = themes.map((theme, w) => ({
 
 const priceItems = [
   'One episode you already recorded, up to 75 minutes',
-  'The guide and the month built from it, live within 48 hours of complete intake',
-  'One consolidated revision round',
+  'The guide and the campaign built from it, delivered within 72 hours of complete intake',
+  'Revisions until you would publish it',
   'Your money back if you wouldn’t\u00a0publish\u00a0it',
 ];
 
@@ -54,7 +54,7 @@ export default function Home() {
       <section className="desk container wide" aria-labelledby="desk-title">
         <div className="desk-intro">
           <h1 id="desk-title"><span className="h1-line">We listen to every minute.</span> <span className="h1-line">You keep the best ones.</span></h1>
-          <p className="desk-lede">Afterword turns one podcast episode from your US advisory firm into a tailored month of content in your own words. I listen to every minute and pick the lines worth keeping.</p>
+          <p className="desk-lede">Afterword turns one podcast episode from your US advisory firm into a finished campaign in your own words, every time you release one. I listen to every minute and pick the lines worth keeping.</p>
           <PodcastFinder />
           <div className="desk-sign">
             <img src="/home/portrait.webp" alt="Andreas Högberg" width="64" height="64" />
@@ -120,7 +120,7 @@ export default function Home() {
         <Reveal className="container wide">
           <div className="story-head">
             <h2 id="guide-title">Your best episode, made into something your clients keep.</h2>
-            <p>Every month starts with one recording. I find the argument in it and set it as a designed <span className="nowrap">8–16&nbsp;page</span> guide in your brand, with every quote checked against the minute it was said.</p>
+            <p>Every campaign starts with one recording. I find the argument in it and set it as a designed <span className="nowrap">8–16&nbsp;page</span> guide in your brand, with every quote checked against the minute it was said.</p>
           </div>
           <div className="spread spread-book" role="img" aria-label="Sample guide spread: Why buyers walk away, from The Exit Room episode 42">
             <div className="spread-page spread-left">
@@ -141,7 +141,7 @@ export default function Home() {
               </ol>
             </div>
           </div>
-          <p className="story-foot">The Exit Room is a sample show. <Link className="text-link" href="/sample">See a real sample month, guide included →</Link></p>
+          <p className="story-foot">The Exit Room is a sample show. <Link className="text-link" href="/sample">See a real sample campaign, guide included →</Link></p>
         </Reveal>
       </section>
 
@@ -191,18 +191,19 @@ export default function Home() {
       </section>
 
       <section className="pricing pricing-calm" id="pricing" aria-labelledby="pricing-title"><div className="container pricing-grid">
-        <div className="pricing-copy"><h2 id="pricing-title">Start with one episode. Stay if it works.</h2><p>The pilot is your first campaign, built from an episode you have already recorded. The scope is fixed, so there are no hours to track and nothing to negotiate. Anything outside it, I quote before I start.</p><div className="ladder" aria-label="After the pilot"><p className="ladder-title">After the pilot</p><p>If it works, we continue month by month, one recording at a time: the full month, everything listed here, for $1,500/month. No long-term contract.</p></div></div>
+        <div className="pricing-copy"><h2 id="pricing-title">Start with one episode. Stay if it works.</h2><p>The pilot is your first campaign, built from an episode you have already recorded. The scope is fixed, so there are no hours to track and nothing to negotiate. Anything outside it, I quote before I start.</p><div className="ladder" aria-label="After the pilot"><p className="ladder-title">After the pilot</p><p>If it works, every episode you release becomes a campaign. Send one request at a time: a new episode, or changes to one I have made. Each comes back within 72 hours, with as many revisions as you need. $1,500/month, cancel anytime.</p></div></div>
         <div className="price-card"><div className="price-head"><span><small>Afterword pilot</small><b>One episode, one campaign</b></span><strong>$500<small> once</small></strong></div><ul>{priceItems.map(item => <li key={item}><Check size={18} />{item}</li>)}</ul><Link className="button button-primary button-full" href="/apply">Start with a $500 pilot</Link><p>No sales call. Apply with a link to the episode.</p></div>
       </div></section>
 
       <section className="faq-section container"><div><h2>Questions I get asked</h2></div><div className="faq-list">
-        <details><summary>Do we need a sales call?</summary><p>No. Apply with a source link and your commercial context. I reply by email with the campaign direction, you pay $500 for the pilot, and I build your first campaign. If you want to continue after that, you start a monthly plan by card, without a meeting.</p></details>
+        <details><summary>Do we need a sales call?</summary><p>No. Apply with a source link and your commercial context. I reply by email with the campaign direction, you pay $500 for the pilot, and I build your first campaign. If you want to continue after that, you start the membership by card, without a meeting.</p></details>
         <details><summary>What counts as a source asset?</summary><p>A recorded podcast episode, webinar, workshop, keynote, interview, or presentation with enough original expertise to develop a useful point of view.</p></details>
         <details><summary>Does AI write everything?</summary><p>Automation handles transcription, extraction, first drafts, consistency checks, and production. I stay responsible for the narrative, factual flags, and final quality.</p></details>
-        <details><summary>Do you make video?</summary><p>Yes. Every month includes short animated clips of your key figure and strongest line, in your brand and sized for LinkedIn. If you send the video or audio file, I also cut captioned clips of the speaker, with every quote checked against the recording.</p></details>
+        <details><summary>How many episodes can we send?</summary><p>As many as you release, one request at a time. When I deliver a campaign, you send the next one. Most firms release two to four episodes a month, and each one comes back within 72 hours of complete intake. Episodes run up to 90 minutes; longer recordings I split or quote first.</p></details>
+        <details><summary>Do you make video?</summary><p>Yes. Every campaign includes short animated clips of your key figure and strongest line, in your brand and sized for LinkedIn. If you send the video or audio file, I also cut captioned clips of the speaker, with every quote checked against the recording.</p></details>
         <details><summary>Can you match our brand?</summary><p>Yes. I build a reusable profile from your website, brand files, approved examples, tone, and the decisions you make during review.</p></details>
         <details><summary>What if we don’t like the first campaign?</summary><p>Then you get your money back. The pilot is built from a recording you already have. If you would not publish it, I refund the $500 and we part ways.</p></details>
-        <details><summary>Is this a long-term contract?</summary><p>No. It is a monthly service. The deliberately fixed scope makes it easy to continue when it is useful and stop when it is not.</p></details>
+        <details><summary>Is this a long-term contract?</summary><p>No. It is a monthly membership you can pause or cancel anytime. Keep it while you are recording, stop when you are not.</p></details>
       </div></section>
 
       <section className="final-cta paper-two"><h2>Send me a recording and I’ll tell you what I’d make of it</h2><p>A public link and your website are enough. Within a day you get an email from me with the guide I would build from it and a straight answer on fit.</p><Link className="button button-primary" href="/apply">Start with a $500 pilot</Link></section>
