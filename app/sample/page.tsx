@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { SiteFooter, SubpageNav } from '../site-chrome';
 
 export const metadata: Metadata = {
-  title: 'A sample month — Afterword',
+  title: 'A sample campaign — Afterword',
   description: 'The real files Afterword produced from one webinar: a designed field guide, a LinkedIn carousel, eight post visuals, motion clips, an editorial brief and a 30-day publishing plan.',
 };
 
@@ -33,7 +33,7 @@ const posts = [
 export default function SamplePage() {
   return <main>
     <SubpageNav />
-    <section className="subpage-hero container"><div><p className="section-label">A sample month</p><h1>What one webinar turned into</h1><p className="lede">We never publish client work: every campaign stays confidential. So this sample is built from a fictional firm and speaker. The files are exactly what our production system made from the recording, with the same format, design and checks a client receives.</p></div><div className="source-summary"><p>The source</p><div className="source-summary-main"><b aria-hidden="true">▶</b><div><strong>“Why approved rate changes quietly revert”</strong><span>Northstar Advisory · client webinar · Maya Chen, Managing Partner</span></div></div><div className="timeline"><span><b>Day 1</b> recording in</span><span><b>Day 2</b> review link</span><span><b>Day 3</b> final files</span></div></div></section>
+    <section className="subpage-hero container"><div><p className="section-label">A sample campaign</p><h1>What one webinar turned into</h1><p className="lede">We never publish client work: every campaign stays confidential. So this sample is built from a fictional firm and speaker. The files are exactly what our production system made from the recording, with the same format, design and checks a client receives.</p></div><div className="source-summary"><p>The source</p><div className="source-summary-main"><b aria-hidden="true">▶</b><div><strong>“Why approved rate changes quietly revert”</strong><span>Northstar Advisory · client webinar · Maya Chen, Managing Partner</span></div></div><div className="timeline"><span><b>Day 1</b> recording in</span><span><b>Day 2</b> review link</span><span><b>Day 3</b> final files</span></div></div></section>
 
     <section className="paper-two"><div className="container sample-section">
       <div className="sample-heading"><div><p className="section-label">The guide</p><h2>A 10-page field guide in the client’s own brand</h2></div><p>Typography and colour are taken from the client’s website. Every quote and figure is checked against the recording and marked with the time it was said. <a className="text-link" href={`${A}/northstar-field-guide.pdf`} target="_blank" rel="noreferrer">Open the full PDF →</a></p></div>

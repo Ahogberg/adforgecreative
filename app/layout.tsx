@@ -8,18 +8,18 @@ const caslon = Libre_Caslon_Text({ variable: '--font-display', subsets: ['latin'
 
 export const metadata: Metadata = {
   metadataBase: new URL(brand.siteUrl),
-  title: 'Afterword — One expert session. One month of content.',
+  title: 'Afterword — Every episode becomes a finished campaign.',
   description:
-    'A productized content service for expert-led B2B companies. Turn one webinar, podcast, workshop, or keynote into a complete campaign, with the first review within 48 hours.',
+    'Every podcast episode you release becomes a finished campaign: guide, posts, emails and clips in your own words. One request at a time, delivered within 72 hours, unlimited revisions. $1,500/month, cancel anytime.',
   openGraph: {
-    title: 'Afterword — One expert session. One month of content.',
-    description: 'A complete B2B campaign from one expert source, with the first review within 48 hours.',
+    title: 'Afterword — Every episode becomes a finished campaign.',
+    description: 'Every episode you release becomes a finished campaign. One request at a time, delivered within 72 hours, unlimited revisions.',
     images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Afterword Monthly editorial service' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Afterword — One expert session. One month of content.',
-    description: 'A complete B2B campaign from one expert source, with the first review within 48 hours.',
+    title: 'Afterword — Every episode becomes a finished campaign.',
+    description: 'Every episode you release becomes a finished campaign. One request at a time, delivered within 72 hours, unlimited revisions.',
     images: ['/og.png'],
   },
 };

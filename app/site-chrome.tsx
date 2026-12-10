@@ -16,7 +16,7 @@ export function MainNav() {
         <Wordmark />
         <div className="nav-links">
           <a href="#how">How it works</a>
-          <Link href="/sample">Sample month</Link>
+          <Link href="/sample">Sample campaign</Link>
           <a href="#pricing">Pricing</a>
         </div>
         <Link className="button button-small button-primary nav-cta" href="/apply">Start with a $500 pilot</Link>
@@ -45,7 +45,7 @@ export function SiteFooter({ note }: { note?: string }) {
         <div className="footer-center">
           {note && <p>{note}</p>}
           <div className="footer-links">
-            <Link href="/sample">Sample month</Link>
+            <Link href="/sample">Sample campaign</Link>
             <Link href="/review">How review works</Link>
             <Link href="/apply">Apply</Link>
             <Link href="/terms">Terms</Link>

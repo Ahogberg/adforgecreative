@@ -1,6 +1,6 @@
 ---
 name: Afterword
-description: One recorded episode, read in full by a named editor, made into a month of content in the client's own words.
+description: One recorded episode, read in full by a named editor, made into a finished campaign in the client's own words, every time they release one.
 colors:
   forest: "#1f4d3a"
   forest-hover: "#17392b"

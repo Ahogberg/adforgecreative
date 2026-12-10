@@ -26,19 +26,21 @@ Success for Afterword: paid $500 pilots that convert to monthly subscriptions.
 
 - Built from the firm's own recorded words, not new content: every quote and number is checked against the recording.
 - Tailored before purchase: the prospect sees a guide made from their own episode, in their own brand, and a map of the five archive episodes worth turning into guides.
-- Live, not a folder of files: the guide page is hosted by Afterword and goes live within 48 hours, so the client never needs to hand over passwords. The client gets a note for the first download and a 30-day report with leads, downloads, booking clicks and the next episodes to make.
+- Live, not a folder of files: the guide page is hosted by Afterword and goes live within 72 hours, so the client never needs to hand over passwords. The client gets a note for the first download and a 30-day report with leads, downloads, booking clicks and the next episodes to make.
 - Editor-led: Andreas, the founder, is the named editor who approves every delivery and takes few clients at a time.
 
 ## Operating Context
 
-- Sales path: cold email (no link in the first message) or partner referral → reply → free sample guide and private guide page → $500 pilot paid via Stripe → full package live within 48 hours → subscription offered about ten days after delivery.
+- Sales path: cold email (no link in the first message) or partner referral → reply → free sample guide and private guide page → $500 pilot paid via Stripe → full package live within 72 hours → subscription offered about ten days after delivery.
 - No sales calls; questions are handled by email.
 - The client reviews in a view-only review link; downloads unlock on payment.
 - Hosted guide pages live at afterwordmonthly.com/g/{firm}.
 
 ## Capabilities and Constraints
 
-- Offer (current): $500 one-off risk-free pilot (money back if the client would not publish the guide), credited against a subscription taken within 14 days. Subscription list price about $1,500/month. A start tier (about $750/month) and a founding rate ($900/month for three months for the first three clients) are proposals, not decided.
+- Offer (decided 2026-12-09): a membership modelled on one-active-request services. "Every episode you release becomes a finished campaign. One request at a time, delivered within 72 hours, unlimited revisions. $1,500/month, cancel anytime." A request is a new recording or changes to a delivered campaign; the next starts when the current one is delivered. Fair use: recordings up to 90 minutes, one active request per membership, formats outside the package quoted separately. Most clients will use 2–4 episodes a month; the volume is a marketing promise, not the expected load.
+- Entry offer: $500 one-off risk-free pilot (money back if the client would not publish the guide), credited against a membership taken within 14 days. A start tier and a founding rate are proposals, not decided.
+- Never describe the membership as "one thing per month".
 - Source: podcast episodes first; webinars and other recordings are accepted.
 - Package today: guide (PDF), hosted guide page, LinkedIn posts, email sequence, carousel, motion clips (animated key figure and strongest line), captioned speaker clips when a video file is supplied, editorial brief, 30-day plan and archive map.
 - Open: whether the package includes a produced short film (60–90 s) as the main video. Not decided; do not promise it until it is.
@@ -63,7 +65,7 @@ Success for Afterword: paid $500 pilots that convert to monthly subscriptions.
 1. The client's own words are the material; nothing is claimed that is not in the recording.
 2. Show, don't describe: the strongest proof is a guide made from the visitor's own episode.
 3. Strategy over deliverables: every piece serves one argument and a plan for the archive.
-4. No friction and no access: no sales call, no passwords, live within 48 hours.
+4. No friction and no access: no sales call, no passwords, live within 72 hours.
 5. A person stands behind it: one named editor, few clients, nothing shipped that he would not publish.
 
 ## Accessibility & Inclusion
