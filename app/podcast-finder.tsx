@@ -78,13 +78,14 @@ export function PodcastFinder() {
                       <span className="finder-title">{p.title}</span>
                       <span className="finder-meta">{[p.minutes && `${p.minutes} min`, p.published].filter(Boolean).join(' · ')}</span>
                       <span className="finder-reason">{p.reason}</span>
+                      <Link className="text-link finder-use" href={applyHref(url, p.title)}>Use this episode</Link>
                     </li>
                   ))}
                 </ol>
               </>
             )}
             <div className="finder-next">
-              <Link className="button button-primary" href="/apply">Start a $500 pilot with one of these</Link>
+              <Link className="button button-primary" href={applyHref(url, state.result.picks[0]?.title)}>Start a $500 pilot with one of these</Link>
               <span>Money back if you wouldn&apos;t publish it.</span>
             </div>
           </div>
@@ -92,4 +93,13 @@ export function PodcastFinder() {
       </div>
     </div>
   );
+}
+
+/** The application, prefilled with the feed and the strongest pick, so the choice is not lost. */
+function applyHref(feed: string, episode?: string): string {
+  const params = new URLSearchParams();
+  if (feed.trim()) params.set('feed', feed.trim());
+  if (episode) params.set('episode', episode);
+  const query = params.toString();
+  return query ? `/apply?${query}` : '/apply';
 }
