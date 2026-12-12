@@ -53,7 +53,8 @@ export default function TermsPage() {
 
         <section>
           <h2>Price and payment</h2>
-          <p>You start with a pilot: one campaign built from one recording you already have, for US$500, paid in advance through our payment provider. We start production once the payment and complete intake have been received, and send the review link within 72 hours. If you would not publish the campaign, tell us and we refund the US$500 in full; the campaign then stays ours, so please do not publish or reuse it. The pilot is offered once per firm, to firms we accept.</p>
+          <p>You start with a pilot: one campaign built from one recording you already have, for US$500, paid in advance through our payment provider. We start production once the payment and complete intake have been received, and send the review link within 72 hours. If you would not publish the campaign, tell us and we refund the US$500 in full; the campaign then stays ours, so please do not publish or reuse it, and we take down any guide page we host for it. The pilot is offered once per firm, to firms we accept.</p>
+          <p>Paying is not a decision to publish. Nothing we host for you, such as the guide page, its PDF and its sign-up form, goes public until you have approved the campaign.</p>
           <p>After the pilot you can continue on the membership described above at US$1,500 per month. The membership is billed in advance each month, and we work on requests while the membership is paid.</p>
           <p>Prices exclude any taxes that apply to you, such as VAT or sales tax, which are added where required.</p>
         </section>
