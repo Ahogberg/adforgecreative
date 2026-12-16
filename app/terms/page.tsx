@@ -47,7 +47,7 @@ export default function TermsPage() {
 
         <section>
           <h2>Delivery and revisions</h2>
-          <p>We send a private review link within 72 hours of complete intake: the recording, your website, and answers to the intake questions. Delivery times are business days and are targets we aim to meet, not guarantees. Revisions are unlimited: send your changes together in one note each time, and we apply them and send the campaign back, usually within 72 hours. While a campaign is in revision, it is your active request.</p>
+          <p>We send a private review link within 72 hours of payment and complete intake: the recording, your website, and answers to the intake questions. We count calendar hours, including weekends. Revisions are unlimited: send your changes together in one note each time, and we apply them and send the campaign back, usually within 72 hours. While a campaign is in revision, it is your active request.</p>
           <p>Every quote and figure is checked against your recording. You remain responsible for approving the content before you publish it, including any claims about your own business, clients or results.</p>
         </section>
 
@@ -55,7 +55,7 @@ export default function TermsPage() {
           <h2>Price and payment</h2>
           <p>You start with a pilot: one campaign built from one recording you already have, for US$500, paid in advance through our payment provider. We start production once the payment and complete intake have been received, and send the review link within 72 hours. If you would not publish the campaign, tell us and we refund the US$500 in full; the campaign then stays ours, so please do not publish or reuse it, and we take down any guide page we host for it. The pilot is offered once per firm, to firms we accept.</p>
           <p>Paying is not a decision to publish. Nothing we host for you, such as the guide page, its PDF and its sign-up form, goes public until you have approved the campaign.</p>
-          <p>After the pilot you can continue on the membership described above at US$1,500 per month. The membership is billed in advance each month, and we work on requests while the membership is paid.</p>
+          <p>After the pilot you can continue on the membership described above at US$1,500 per month. If your review offers a pilot credit, open membership checkout within 14 days of the first review link being sent. The $500 credit applies once, bringing the first month to $1,000. Revisions do not restart the window. Subsequent months cost $1,500. The membership is billed in advance each month, and we work on requests while the membership is paid.</p>
           <p>Prices exclude any taxes that apply to you, such as VAT or sales tax, which are added where required.</p>
         </section>
 

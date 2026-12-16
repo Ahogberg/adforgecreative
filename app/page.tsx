@@ -40,7 +40,7 @@ const plan = themes.map((theme, w) => ({
 
 const priceItems = [
   'One episode you already recorded, up to 75 minutes',
-  'The guide and the campaign built from it, delivered within 72 hours of complete intake',
+  'The guide and the campaign built from it, delivered within 72 hours of payment and complete intake',
   'Revisions until you would publish it',
   'Your money back if you wouldn’t\u00a0publish\u00a0it',
 ];
@@ -53,8 +53,8 @@ export default function Home() {
       {/* 1 — The editor's desk: one line from a recording becomes everything else. */}
       <section className="desk container wide" aria-labelledby="desk-title">
         <div className="desk-intro">
-          <h1 id="desk-title"><span className="h1-line">We listen to every minute.</span> <span className="h1-line">You keep the best ones.</span></h1>
-          <p className="desk-lede">Afterword turns one podcast episode from your US advisory firm into a finished campaign in your own words, every time you release one. I listen to every minute and pick the lines worth keeping.</p>
+          <h1 id="desk-title"><span className="h1-line">You record an episode.</span> <span className="h1-line">We build the campaign.</span></h1>
+          <p className="desk-lede">Afterword turns one podcast episode from your US advisory firm into a finished campaign in your own words, every time you release one. I choose the argument, check the quotes and edit every campaign.</p>
           <PodcastFinder />
           <div className="desk-sign">
             <img src="/home/portrait.webp" alt="Andreas Högberg" width="64" height="64" />
@@ -191,7 +191,7 @@ export default function Home() {
       </section>
 
       <section className="pricing pricing-calm" id="pricing" aria-labelledby="pricing-title"><div className="container pricing-grid">
-        <div className="pricing-copy"><h2 id="pricing-title">Start with one episode. Stay if it works.</h2><p>The pilot is your first campaign, built from an episode you have already recorded. The scope is fixed, so there are no hours to track and nothing to negotiate. Anything outside it, I quote before I start.</p><div className="ladder" aria-label="After the pilot"><p className="ladder-title">After the pilot</p><p>If it works, every episode you release becomes a campaign. Send one request at a time: a new episode, or changes to one I have made. Each comes back within 72 hours, with as many revisions as you need. $1,500/month, cancel anytime.</p></div></div>
+        <div className="pricing-copy"><h2 id="pricing-title">Start with one episode. Stay if it works.</h2><p>The pilot is your first campaign, built from an episode you have already recorded. The scope is fixed, so there are no hours to track and nothing to negotiate. Anything outside it, I quote before I start.</p><div className="ladder" aria-label="After the pilot"><p className="ladder-title">After the pilot</p><p>If it works, every episode you release becomes a campaign. Send one request at a time: a new episode, or changes to one I have made. Each comes back within 72 hours, with as many revisions as you need. $1,500/month, cancel anytime. If your review includes a pilot credit, open checkout within 14 days of receiving the review link to apply the $500 to your first month.</p></div></div>
         <div className="price-card"><div className="price-head"><span><small>Afterword pilot</small><b>One episode, one campaign</b></span><strong>$500<small> once</small></strong></div><ul>{priceItems.map(item => <li key={item}><Check size={18} />{item}</li>)}</ul><Link className="button button-primary button-full" href="/apply">Start with a $500 pilot</Link><p>No sales call. Apply with a link to the episode.</p></div>
       </div></section>
 
