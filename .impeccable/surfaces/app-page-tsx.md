@@ -7,7 +7,7 @@ related_targets: []
 
 # Surface brief: homepage (premium scroll)
 
-Scope: afterwordmonthly.com homepage, Persuade mode. Visitor: founder of a US advisory firm (fractional CFO, exit/M&A, RevOps) with a podcast. Job: feel that Afterword is a tailored, editor-led experience; action: paste podcast → see 5 best episodes → $500 pilot. Proof: process demonstrated on a labelled SAMPLE (The Exit Room, synthetic); no clients, testimonials, logos or follower counts exist. Constraints: existing calm brand (established world), no produced short film promised, real editor portrait only.
+Scope: afterwordmonthly.com homepage, Persuade mode. Visitor: founder of a US advisory firm (fractional CFO, exit/M&A, RevOps) with a podcast. Job: feel that Afterword is a tailored, editor-led experience; action: paste podcast → see 5 best episodes → free preview, then a $499 first campaign. Proof: process demonstrated on a labelled SAMPLE (The Exit Room, synthetic); no clients, testimonials, logos or follower counts exist. Constraints: existing calm brand (established world), no produced short film promised, real editor portrait only.
 
 ## Direction contract
 
@@ -15,9 +15,9 @@ THESIS: The page is the editor's desk: one sentence from a real recording, under
 
 OWN-WORLD: The existing Afterword world: warm paper ground (#f6f2ea), Libre Caslon display, Figtree text, forest green (#1f4d3a) as the single accent for the underline, actions and the price; white cards with hairline rules and soft long shadows; mono timestamps.
 
-STORY: The visitor sees their own medium (a transcript) treated with care, watches one line become a guide cover and a post, opens the guide spread, sees a month planned around it, tries the podcast tool, and starts a $500 pilot with money back.
+STORY: The visitor sees their own medium (a transcript) treated with care, watches one line become a guide cover and a post, opens the guide spread, sees a month planned around it, tries the podcast tool, and starts with a free preview. The full first campaign is $499, and membership is two recordings a month for $1,500.
 
-FIRST VIEWPORT: Nav across the top (wordmark, How it works, Sample month, Pricing, green "Start with a $500 pilot"). Left two-thirds: two-line Caslon headline "We listen to every minute. You keep the best ones.", lede, the podcast input with green "Find my best episodes", then editor signature (real portrait) and the pilot line. Lower band, full width: transcript card (left, ~47%) with the 14:32 line underlined in green; "This line becomes…" card (right) holding a guide cover and a post built from that line.
+FIRST VIEWPORT: Nav across the top (wordmark, How it works, Sample month, Pricing, green "Start with a free preview"). Left two-thirds: two-line Caslon headline "We listen to every minute. You keep the best ones.", lede, the podcast input with green "Find my best episodes", then editor signature (real portrait) and the price line. Lower band, full width: transcript card (left, ~47%) with the 14:32 line underlined in green; "This line becomes…" card (right) holding a guide cover and a post built from that line.
 
 FORM: A whole surface inside an established world (the incumbent calm Afterword brand); editor-led comp (lugn-3-redaktoren.png) leading a scroll story into the guide spread (lugn-1) and month plan (lugn-2), the user's pick after rejecting the rolled replacement world. seed:8ec87e2195862c5e
 

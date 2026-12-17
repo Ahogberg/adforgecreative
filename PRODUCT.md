@@ -10,7 +10,7 @@ web
 
 Primary: founders and partners of small, founder-led US advisory firms (about 5–50 people) with no marketing team or agency: fractional CFOs, exit-planning and M&A advisors, RevOps and sales consultancies, and increasingly financial advisors (RIAs) and small law firms. They host their own podcast or appear as guests on others'.
 
-Situation: they arrive from a short, personal cold email or a partner referral that names one of their own episodes. They are busy, sceptical of agencies and new to Afterword. The job on the site is to decide whether to trust Afterword with one episode for a $500 pilot, without a sales call.
+Situation: they arrive from a short, personal cold email or a partner referral that names one of their own episodes. They are busy, sceptical of agencies and new to Afterword. The job on the site is to decide whether to trust Afterword with one episode for a free preview, then a $499 first campaign, without a sales call.
 
 Secondary: partners (networks and accelerators for fractional CFOs and exit planners, podcast producers) who would refer clients.
 
@@ -20,7 +20,7 @@ Afterword turns expertise the firm has already recorded, mainly podcast episodes
 
 Success for the client: they feel they have received a strategy that holds, a considered plan for what their back catalogue becomes, not loose deliverables. Measured outcomes are downloads, leads and booked calls.
 
-Success for Afterword: paid $500 pilots that convert to monthly subscriptions.
+Success for Afterword: $499 first campaigns that convert to a $1,500 monthly membership for two recordings a month.
 
 ## Positioning
 
@@ -31,16 +31,15 @@ Success for Afterword: paid $500 pilots that convert to monthly subscriptions.
 
 ## Operating Context
 
-- Sales path: cold email (no link in the first message) or partner referral → reply → free sample guide and private guide page → $500 pilot paid via Stripe → full package live within 72 hours → subscription offered about ten days after delivery.
+- Sales path: cold email (no link in the first message) or partner referral → reply → free preview (guide cover, two to three spreads, and two LinkedIn posts) and a private guide page → $499 first campaign paid via Stripe → full package within 72 hours of payment and complete intake → membership of two recordings a month at $1,500 offered after delivery.
 - No sales calls; questions are handled by email.
 - The client reviews in a view-only review link; downloads unlock on payment.
 - Hosted guide pages live at afterwordmonthly.com/g/{firm}.
 
 ## Capabilities and Constraints
 
-- Offer (decided 2026-12-09): a membership modelled on one-active-request services. "Every episode you release becomes a finished campaign. One request at a time, delivered within 72 hours, unlimited revisions. $1,500/month, cancel anytime." A request is a new recording or changes to a delivered campaign; the next starts when the current one is delivered. Fair use: recordings up to 90 minutes, one active request per membership, formats outside the package quoted separately. Most clients will use 2–4 episodes a month; the volume is a marketing promise, not the expected load.
-- Entry offer: $500 one-off risk-free pilot (money back if the client would not publish the guide), credited against a membership taken within 14 days. A start tier and a founding rate are proposals, not decided.
-- Never describe the membership as "one thing per month".
+- Offer (updated 2026-12-17): membership is two recordings a month for $1,500, cancel anytime. Each campaign is delivered within 72 hours of complete intake, with revisions until the client would publish. We work on one recording at a time. Fair use: recordings up to 90 minutes, one active request per membership, formats outside the package quoted separately. Further recordings beyond the two are quoted before we start.
+- Entry offer: a free preview from a recording the prospect already has (guide cover, two to three spreads, and two LinkedIn posts). The preview is the clean file served at /preview/{token}. The full first campaign is a one-time US$499, paid before production. If they do not buy it, they owe nothing.
 - Source: podcast episodes first; webinars and other recordings are accepted.
 - Package today: guide (PDF), hosted guide page, LinkedIn posts, email sequence, carousel, motion clips (animated key figure and strongest line), captioned speaker clips when a video file is supplied, editorial brief, 30-day plan and archive map.
 - Open: whether the package includes a produced short film (60–90 s) as the main video. Not decided; do not promise it until it is.

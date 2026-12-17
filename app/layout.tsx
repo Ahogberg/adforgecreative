@@ -8,18 +8,18 @@ const caslon = Libre_Caslon_Text({ variable: '--font-display', subsets: ['latin'
 
 export const metadata: Metadata = {
   metadataBase: new URL(brand.siteUrl),
-  title: 'Afterword — Every episode becomes a finished campaign.',
+  title: 'Afterword — Two recordings a month. One finished campaign each.',
   description:
-    'Every podcast episode you release becomes a finished campaign: guide, posts, emails and clips in your own words. One request at a time, delivered within 72 hours, unlimited revisions. $1,500/month, cancel anytime.',
+    'A free preview from a recording you already have, then a $499 first campaign. Membership is $1,500 a month for two recordings, delivered within 72 hours.',
   openGraph: {
-    title: 'Afterword — Every episode becomes a finished campaign.',
-    description: 'Every episode you release becomes a finished campaign. One request at a time, delivered within 72 hours, unlimited revisions.',
+    title: 'Afterword — Two recordings a month. One finished campaign each.',
+    description: 'A free preview first. The full first campaign is $499. Membership is $1,500 a month for two recordings, delivered within 72 hours.',
     images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Afterword Monthly editorial service' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Afterword — Every episode becomes a finished campaign.',
-    description: 'Every episode you release becomes a finished campaign. One request at a time, delivered within 72 hours, unlimited revisions.',
+    title: 'Afterword — Two recordings a month. One finished campaign each.',
+    description: 'A free preview first. The full first campaign is $499. Membership is $1,500 a month for two recordings, delivered within 72 hours.',
     images: ['/og.png'],
   },
 };

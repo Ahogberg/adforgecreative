@@ -205,7 +205,7 @@ Two containers: the standard 1240px and a wide 1480px for the homepage desk and 
 
 Composition is asymmetric two-column almost everywhere (roughly 0.8 to 1.2 splits with a clamp(40px, 6vw, 96px) gap): editor letter, pricing, FAQ. The homepage desk is a text column over a full-width band of two cards (about 45:47.5). Story heads are left aligned over the artifact they introduce; the only centred block is the closing call.
 
-Responsive behaviour: at 1100px the desk cards stack; at 900px every two-column layout becomes one column, nav links hide (the green pilot button stays), the open book becomes two separate photographed pages, and the month plan becomes a list of only the days that have an item; at 600px the transcript shows the kept line with one line either side, the post loses its body, button rows go full width and the finder button sits under the input.
+Responsive behaviour: at 1100px the desk cards stack; at 900px every two-column layout becomes one column, nav links hide (the green apply button stays), the open book becomes two separate photographed pages, and the month plan becomes a list of only the days that have an item; at 600px the transcript shows the kept line with one line either side, the post loses its body, button rows go full width and the finder button sits under the input.
 
 ## Elevation & Depth
 
@@ -230,7 +230,7 @@ Small, tight corners that read as print and paper rather than app chrome: 3px on
 ### Buttons
 Quiet, solid and rectangular.
 - **Shape:** nearly square corners (3px).
-- **Primary:** forest ground, paper text, Figtree 600 at 15px, 50px tall (42px small, 46px in the finder). Every primary call to action says the offer: "Start with a $500 pilot".
+- **Primary:** forest ground, paper text, Figtree 600 at 15px, 50px tall (42px small, 46px in the finder). Every primary call to action says the offer: "Start with a free preview".
 - **Hover / Focus:** background deepens to Night Forest and the button lifts 1px over 0.2s; focus shows a 2px forest outline offset 3px.
 - **Secondary:** transparent with a 22% ink hairline that darkens to ink on hover. Used on subpages only.
 
@@ -251,7 +251,7 @@ Quiet, solid and rectangular.
 - **Error:** Brick border and a Brick message below, written as what to do next; the error clears as soon as the visitor types.
 
 ### Navigation
-Wordmark "Afterword." in Caslon 24px (the full stop in forest), then three Figtree 15px links in Ink 2 that turn forest on hover, then the small primary pilot button pushed right. A single hairline under the bar, 64px tall (60px on phones). Under 900px only the wordmark and the button remain.
+Wordmark "Afterword." in Caslon 24px (the full stop in forest), then three Figtree 15px links in Ink 2 that turn forest on hover, then the small primary apply button pushed right. A single hairline under the bar, 64px tall (60px on phones). Under 900px only the wordmark and the button remain.
 
 ### The Desk (signature)
 A transcript card and a "This line becomes…" card side by side. The transcript lists timestamped lines; the kept line's timestamp turns forest and its text sits on a 9% forest wash with a 2px forest underline. Beside it, the same sentence is already set as a guide cover (paper gradient, Caslon title, watercolour hills cropped at the foot) and as a LinkedIn-style post with a forest monogram avatar.

@@ -4,8 +4,8 @@ import { SubpageNav } from '../site-chrome';
 import { ApplicationForm } from './application-form';
 
 export const metadata: Metadata = {
-  title: 'Start an Afterword pilot',
-  description: 'Share one podcast episode or recording and start a $500 Afterword pilot, with your money back if you would not publish it.',
+  title: 'Apply for Afterword',
+  description: 'Share one podcast episode or recording. A free preview comes first. The full first campaign is $499, and membership is $1,500 a month for two recordings.',
 };
 
 export default function ApplyPage() {
@@ -19,19 +19,20 @@ export default function ApplyPage() {
           <p>
             Give us the commercial context and one podcast episode or other recording. Within 24 hours,
             we reply by email with the angle we would develop and a clear fit decision. If it
-            fits, you pay $500 for the pilot and we build your first campaign. Money back if you
-            wouldn&apos;t publish it.
+            fits, we send a free preview of the first campaign. The full campaign is $499;
+            membership is $1,500 a month for two recordings after that.
           </p>
           <div className="apply-summary">
-            <span>Afterword pilot</span>
-            <strong>$500, once</strong>
+            <span>Full first campaign</span>
+            <strong>$499, once</strong>
             <ul>
+              <li>Free preview from your recording</li>
+              <li>Membership, two recordings a month, $1,500</li>
               <li>One podcast episode or other recording, up to 90 minutes</li>
               <li>Designed guide, 8 posts with visuals, a carousel and motion clips</li>
               <li>3 emails and landing-page copy</li>
-              <li>Delivered within 72 hours of complete intake</li>
+              <li>Delivered within 72 hours of payment and complete intake</li>
               <li>Revisions until you would publish it</li>
-              <li>Money back if you wouldn&apos;t publish it</li>
               <li>No discovery or sales meeting required</li>
             </ul>
           </div>

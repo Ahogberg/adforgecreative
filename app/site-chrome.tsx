@@ -19,7 +19,7 @@ export function MainNav() {
           <Link href="/sample">Sample campaign</Link>
           <a href="#pricing">Pricing</a>
         </div>
-        <Link className="button button-small button-primary nav-cta" href="/apply">Start with a $500 pilot</Link>
+        <Link className="button button-small button-primary nav-cta" href="/apply">Start with a free preview</Link>
       </nav>
     </header>
   );
