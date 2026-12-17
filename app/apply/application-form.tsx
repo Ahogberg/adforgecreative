@@ -12,6 +12,7 @@ export function ApplicationForm({ apiUrl, contactEmail }: { apiUrl: string; cont
   const [chosen, setChosen] = useState<{ feed: string; episode: string }>({ feed: '', episode: '' });
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
+    // oxlint-disable-next-line react/react-compiler -- the query string is only available after mount
     setChosen({ feed: (params.get('feed') ?? '').slice(0, 1000), episode: (params.get('episode') ?? '').slice(0, 300) });
   }, []);
 
@@ -75,7 +76,7 @@ export function ApplicationForm({ apiUrl, contactEmail }: { apiUrl: string; cont
       <label>Who is the expert in the recording? <small>Optional</small><input name="expertName" placeholder="Maya Chen, Managing Partner" /></label>
       <label>Three of their own LinkedIn posts <small>Optional, but the best way to get their voice right</small><textarea name="voiceExamples" rows={6} placeholder={'Paste posts they wrote themselves.\n---\nSeparate posts with a line of three dashes.'} /></label>
       <label>Voice notes <small>Optional</small><textarea name="toneNotes" placeholder="Direct, evidence-led, warm; avoid hype" /></label>
-      <label className="form-confirm"><input name="priceConfirmed" type="checkbox" required /><span>I&apos;m applying for a $500 pilot, with my money back if I wouldn&apos;t publish it. This application does not take payment. <a href="/terms" target="_blank" rel="noreferrer">Read the terms</a>.</span></label>
+      <label className="form-confirm"><input name="priceConfirmed" type="checkbox" required /><span>I understand the first campaign is $499 and the membership is $1,500/month for two recordings. This application does not take payment. <a href="/terms" target="_blank" rel="noreferrer">Read the terms</a>.</span></label>
       <input type="hidden" name="primaryColor" value="#1F4D3A" />
       <button className="button button-primary form-submit" disabled={state === 'sending'}>
         {state === 'sending' ? 'Sending…' : apiUrl ? 'Send application' : 'Open email application'}
@@ -102,7 +103,7 @@ function mailtoLink(contactEmail: string, data: FormData, referral: string): str
     `Preferred start: ${field(data, 'startTiming')}`,
     referral ? `Preview reference: ${referral}` : '',
   ].join('\n');
-  return `mailto:${contactEmail}?subject=${encodeURIComponent('Afterword pilot application')}&body=${encodeURIComponent(body)}`;
+  return `mailto:${contactEmail}?subject=${encodeURIComponent('Afterword application')}&body=${encodeURIComponent(body)}`;
 }
 
 function field(data: FormData, name: string): string {

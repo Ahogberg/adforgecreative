@@ -445,6 +445,7 @@ h2 { margin: 0; font-size: clamp(36px, 3.8vw, 56px); line-height: 1.08; letter-s
 .finder-button { min-height: 46px; padding-inline: 26px; font-size: 16px; font-weight: 500; }
 .finder-button:disabled { opacity: .75; cursor: progress; transform: none; }
 .button:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+.finder-status { display: block; }
 .finder-status:empty { display: none; }
 .finder-note, .finder-error { margin: 10px 0 0; font-size: 14px; line-height: 1.5; color: var(--ink-3); }
 .finder-error { color: #7a382f; }

@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useId, useState } from 'react';
+import { useId, useState, type SyntheticEvent } from 'react';
 
 type Pick = { title: string; published?: string; minutes?: number; reason: string };
 type Result = { show: string; total: number; picks: Pick[] };
@@ -22,7 +22,7 @@ export function PodcastFinder() {
   const inputId = useId();
   const statusId = useId();
 
-  async function onSubmit(event: React.FormEvent) {
+  async function onSubmit(event: SyntheticEvent<HTMLFormElement, SubmitEvent>) {
     event.preventDefault();
     if (!url.trim()) {
       setState({ kind: 'error', message: 'Paste your podcast link first: Apple Podcasts, your show page, or the RSS feed.' });
@@ -62,7 +62,7 @@ export function PodcastFinder() {
         </button>
       </form>
 
-      <div id={statusId} className="finder-status" role="status" aria-live="polite">
+      <output id={statusId} className="finder-status" aria-live="polite">
         {state.kind === 'loading' && <p className="finder-note">Reading every episode in your feed. This takes a few seconds.</p>}
         {state.kind === 'error' && <p className="finder-error">{state.message}</p>}
         {state.kind === 'done' && (
@@ -85,12 +85,12 @@ export function PodcastFinder() {
               </>
             )}
             <div className="finder-next">
-              <Link className="button button-primary" href={applyHref(url, state.result.picks[0]?.title)}>Start a $500 pilot with one of these</Link>
-              <span>Money back if you wouldn&apos;t publish it.</span>
+              <Link className="button button-primary" href={applyHref(url, state.result.picks[0]?.title)}>Start a free preview with one of these</Link>
+              <span>The full first campaign is $499.</span>
             </div>
           </div>
         )}
-      </div>
+      </output>
     </div>
   );
 }

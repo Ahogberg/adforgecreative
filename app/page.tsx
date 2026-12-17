@@ -39,10 +39,10 @@ const plan = themes.map((theme, w) => ({
 }));
 
 const priceItems = [
-  'One episode you already recorded, up to 75 minutes',
-  'The guide and the campaign built from it, delivered within 72 hours of payment and complete intake',
+  'A free preview first: the guide cover, two to three spreads, and two LinkedIn posts',
+  'One episode you already recorded, up to 90 minutes',
+  'The full campaign, delivered within 72 hours of payment and complete intake',
   'Revisions until you would publish it',
-  'Your money back if you wouldn’t\u00a0publish\u00a0it',
 ];
 
 export default function Home() {
@@ -54,13 +54,13 @@ export default function Home() {
       <section className="desk container wide" aria-labelledby="desk-title">
         <div className="desk-intro">
           <h1 id="desk-title"><span className="h1-line">You record an episode.</span> <span className="h1-line">We build the campaign.</span></h1>
-          <p className="desk-lede">Afterword turns one podcast episode from your US advisory firm into a finished campaign in your own words, every time you release one. I choose the argument, check the quotes and edit every campaign.</p>
+          <p className="desk-lede">Afterword turns two recordings a month from your US advisory firm into finished campaigns, in your own words. I choose the argument, check the quotes and edit every campaign.</p>
           <PodcastFinder />
           <div className="desk-sign">
             <img src="/home/portrait.webp" alt="Andreas Högberg" width="64" height="64" />
             <span className="desk-sign-text">
               <span className="desk-signature">Edited by Andreas Högberg</span>
-              <span className="desk-pilot">Start with a $500 pilot. <span className="nowrap">Money back if you wouldn&apos;t publish it.</span></span>
+              <span className="desk-pilot">A free preview first. <span className="nowrap">The full first campaign is $499.</span></span>
             </span>
           </div>
         </div>
@@ -122,6 +122,8 @@ export default function Home() {
             <h2 id="guide-title">Your best episode, made into something your clients keep.</h2>
             <p>Every campaign starts with one recording. I find the argument in it and set it as a designed <span className="nowrap">8–16&nbsp;page</span> guide in your brand, with every quote checked against the minute it was said.</p>
           </div>
+          {/* The open book is composed type plus a photograph, announced as one image. */}
+          {/* oxlint-disable-next-line jsx-a11y/prefer-tag-over-role */}
           <div className="spread spread-book" role="img" aria-label="Sample guide spread: Why buyers walk away, from The Exit Room episode 42">
             <div className="spread-page spread-left">
               <div className="spread-running"><span>The Exit Room, episode 42</span><span className="sample-tag">Sample</span></div>
@@ -191,22 +193,22 @@ export default function Home() {
       </section>
 
       <section className="pricing pricing-calm" id="pricing" aria-labelledby="pricing-title"><div className="container pricing-grid">
-        <div className="pricing-copy"><h2 id="pricing-title">Start with one episode. Stay if it works.</h2><p>The pilot is your first campaign, built from an episode you have already recorded. The scope is fixed, so there are no hours to track and nothing to negotiate. Anything outside it, I quote before I start.</p><div className="ladder" aria-label="After the pilot"><p className="ladder-title">After the pilot</p><p>If it works, every episode you release becomes a campaign. Send one request at a time: a new episode, or changes to one I have made. Each comes back within 72 hours, with as many revisions as you need. $1,500/month, cancel anytime. If your review includes a pilot credit, open checkout within 14 days of receiving the review link to apply the $500 to your first month.</p></div></div>
-        <div className="price-card"><div className="price-head"><span><small>Afterword pilot</small><b>One episode, one campaign</b></span><strong>$500<small> once</small></strong></div><ul>{priceItems.map(item => <li key={item}><Check size={18} />{item}</li>)}</ul><Link className="button button-primary button-full" href="/apply">Start with a $500 pilot</Link><p>No sales call. Apply with a link to the episode.</p></div>
+        <div className="pricing-copy"><h2 id="pricing-title">See the work first. Then a fixed monthly price.</h2><p>I send a free preview from a recording you already have: the guide cover, two to three spreads, and two LinkedIn posts. The full first campaign is $499. The scope is fixed, so there are no hours to track and nothing to negotiate. Anything outside it, I quote before I start.</p><div className="ladder" aria-label="Membership"><p className="ladder-title">Membership</p><p>Two recordings a month, $1,500, cancel anytime. Each campaign comes back within 72 hours, with as many revisions as you need.</p></div></div>
+        <div className="price-card"><div className="price-head"><span><small>Afterword</small><b>Full first campaign</b></span><strong>$499<small> once</small></strong></div><ul>{priceItems.map(item => <li key={item}><Check size={18} />{item}</li>)}</ul><Link className="button button-primary button-full" href="/apply">Start with a free preview</Link><p>Free preview first. Membership is two recordings a month, $1,500.</p></div>
       </div></section>
 
       <section className="faq-section container"><div><h2>Questions I get asked</h2></div><div className="faq-list">
-        <details><summary>Do we need a sales call?</summary><p>No. Apply with a source link and your commercial context. I reply by email with the campaign direction, you pay $500 for the pilot, and I build your first campaign. If you want to continue after that, you start the membership by card, without a meeting.</p></details>
+        <details><summary>Do we need a sales call?</summary><p>No. Apply with a source link and your commercial context. I reply by email with the campaign direction and a free preview: the guide cover, two to three spreads, and two LinkedIn posts. If you would publish the full campaign, it is $499, paid by card, without a meeting.</p></details>
         <details><summary>What counts as a source asset?</summary><p>A recorded podcast episode, webinar, workshop, keynote, interview, or presentation with enough original expertise to develop a useful point of view.</p></details>
         <details><summary>Does AI write everything?</summary><p>Automation handles transcription, extraction, first drafts, consistency checks, and production. I stay responsible for the narrative, factual flags, and final quality.</p></details>
-        <details><summary>How many episodes can we send?</summary><p>As many as you release, one request at a time. When I deliver a campaign, you send the next one. Most firms release two to four episodes a month, and each one comes back within 72 hours of complete intake. Episodes run up to 90 minutes; longer recordings I split or quote first.</p></details>
+        <details><summary>How many episodes can we send?</summary><p>Two recordings a month, for $1,500. I work on one at a time, and each comes back within 72 hours of complete intake. Episodes run up to 90 minutes; longer recordings I split or quote first.</p></details>
         <details><summary>Do you make video?</summary><p>Yes. Every campaign includes short animated clips of your key figure and strongest line, in your brand and sized for LinkedIn. If you send the video or audio file, I also cut captioned clips of the speaker, with every quote checked against the recording.</p></details>
         <details><summary>Can you match our brand?</summary><p>Yes. I build a reusable profile from your website, brand files, approved examples, tone, and the decisions you make during review.</p></details>
-        <details><summary>What if we don’t like the first campaign?</summary><p>Then you get your money back. The pilot is built from a recording you already have. If you would not publish it, I refund the $500 and we part ways.</p></details>
+        <details><summary>What if we don’t like the preview?</summary><p>Then you don’t pay. The preview is built from a recording you already have, before any payment. If you would publish the full campaign, it is $499. If not, we part ways and you owe nothing.</p></details>
         <details><summary>Is this a long-term contract?</summary><p>No. It is a monthly membership you can pause or cancel anytime. Keep it while you are recording, stop when you are not.</p></details>
       </div></section>
 
-      <section className="final-cta paper-two"><h2>Send me a recording and I’ll tell you what I’d make of it</h2><p>A public link and your website are enough. Within a day you get an email from me with the guide I would build from it and a straight answer on fit.</p><Link className="button button-primary" href="/apply">Start with a $500 pilot</Link></section>
+      <section className="final-cta paper-two"><h2>Send me a recording and I’ll send a free preview</h2><p>A public link and your website are enough. If it is a fit, I send a free preview of the campaign I would build: the guide cover, two to three spreads, and two LinkedIn posts.</p><Link className="button button-primary" href="/apply">Start with a free preview</Link></section>
       <SiteFooter />
     </main>
   );
