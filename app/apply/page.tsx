@@ -8,20 +8,38 @@ export const metadata: Metadata = {
   description: 'Share one podcast episode or recording and start a $500 Afterword pilot, with your money back if you would not publish it.',
 };
 
-export default function ApplyPage() {
+export default async function ApplyPage({ searchParams }: {
+  searchParams: Promise<{ ref?: string; episode?: string }>;
+}) {
+  const { ref, episode } = await searchParams;
+  const fromPreview = Boolean(ref && episode);
   return (
     <main>
       <SubpageNav />
       <section className="apply-layout container">
         <div className="apply-copy">
-          <p className="section-label">Async application · no calendar link</p>
-          <h1>Start without a sales call. We&apos;ll find the campaign.</h1>
-          <p>
-            Give us the commercial context and one podcast episode or other recording. Within 24 hours,
-            we reply by email with the angle we would develop and a clear fit decision. If it
-            fits, you pay $500 for the pilot and we build your first campaign. Money back if you
-            wouldn&apos;t publish it.
-          </p>
+          {fromPreview ? (
+            <>
+              <p className="section-label">Your campaign preview · Next step</p>
+              <h1>Apply for your $500 pilot</h1>
+              <p>
+                Your episode is already selected. Tell us who you want to reach and what they should
+                do next. We’ll confirm the fit by email within 24 hours and ask for the recording
+                or transcript before payment. You won’t be charged when you submit this form.
+              </p>
+            </>
+          ) : (
+            <>
+              <p className="section-label">Async application · no calendar link</p>
+              <h1>Start without a sales call. We&apos;ll find the campaign.</h1>
+              <p>
+                Give us the commercial context and one podcast episode or other recording. Within 24 hours,
+                we reply by email with the angle we would develop and a clear fit decision. If it
+                fits, you pay $500 for the pilot and we build your first campaign. Money back if you
+                wouldn&apos;t publish it.
+              </p>
+            </>
+          )}
           <div className="apply-summary">
             <span>Afterword pilot</span>
             <strong>$500, once</strong>
