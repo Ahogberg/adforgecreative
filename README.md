@@ -1,12 +1,12 @@
 # Afterword
 
-The public site for Afterword Monthly: a productized editorial service for expert-led B2B companies. A free watermarked preview comes first, the full first campaign is $499, and membership is $1,500 a month. The repository keeps its original `adforgecreative` name.
+The public site for Afterword Monthly: a productized editorial service for expert-led B2B companies. A free preview comes first, the full first campaign is $499, and membership is $1,500 a month for two recordings. The repository keeps its original `adforgecreative` name.
 
 ## Positioning
 
-**One expert session. One month of content.**
+**Two recordings a month. One finished campaign each.**
 
-Each monthly source becomes one premium guide, eight LinkedIn posts, three nurture emails, and landing-page copy, with the first delivery within 48 hours after complete intake and one consolidated revision round.
+A free preview comes first. The full first campaign is $499. Membership is $1,500 a month for two recordings, delivered within 72 hours, with revisions until you would publish. Each recording becomes one premium guide, eight LinkedIn posts, three nurture emails, landing-page copy and clips. Fair use: recordings up to 90 minutes, one active request at a time.
 
 The site deliberately sells accountable delivery rather than access to AI. It explains source traceability, reusable brand memory, editorial QA, and finished assets as the reasons to buy instead of managing ChatGPT internally.
 

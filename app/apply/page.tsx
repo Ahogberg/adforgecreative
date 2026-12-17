@@ -4,8 +4,8 @@ import { SubpageNav } from '../site-chrome';
 import { ApplicationForm } from './application-form';
 
 export const metadata: Metadata = {
-  title: 'Apply for Afterword Monthly',
-  description: 'Share one expert source and apply for a founding Afterword Monthly membership.',
+  title: 'Apply for Afterword',
+  description: 'Share one podcast episode or recording. A free preview comes first. The full first campaign is $499, and membership is $1,500 a month for two recordings.',
 };
 
 export default function ApplyPage() {
@@ -17,22 +17,22 @@ export default function ApplyPage() {
           <p className="section-label">Async application · no calendar link</p>
           <h1>Start without a sales call. We&apos;ll find the campaign.</h1>
           <p>
-            Give us the commercial context and one piece of expert material. Within 24 hours,
+            Give us the commercial context and one podcast episode or other recording. Within 24 hours,
             we reply by email with the angle we would develop and a clear fit decision. If it
-            fits, we send a free watermarked preview of the first campaign. The full campaign
-            is $499; membership is $1,500 a month after that.
+            fits, we send a free preview of the first campaign. The full campaign is $499;
+            membership is $1,500 a month for two recordings after that.
           </p>
           <div className="apply-summary">
-            <span>Afterword Monthly</span>
-            <strong>$1,500/month</strong>
+            <span>Full first campaign</span>
+            <strong>$499, once</strong>
             <ul>
-              <li>Free watermarked preview from your recording</li>
-              <li>Full first campaign $499, one-time</li>
-              <li>One source asset up to 75 minutes</li>
+              <li>Free preview from your recording</li>
+              <li>Membership, two recordings a month, $1,500</li>
+              <li>One podcast episode or other recording, up to 90 minutes</li>
               <li>Designed guide, 8 posts with visuals, a carousel and motion clips</li>
               <li>3 emails and landing-page copy</li>
-              <li>First delivery within 48 hours of complete intake</li>
-              <li>One consolidated revision round</li>
+              <li>Delivered within 72 hours of payment and complete intake</li>
+              <li>Revisions until you would publish it</li>
               <li>No discovery or sales meeting required</li>
             </ul>
           </div>

@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { SiteFooter, SubpageNav } from '../site-chrome';
 
 export const metadata: Metadata = {
-  title: 'A sample month — Afterword',
+  title: 'A sample campaign — Afterword',
   description: 'The real files Afterword produced from one webinar: a designed field guide, a LinkedIn carousel, eight post visuals, motion clips, an editorial brief and a 30-day publishing plan.',
 };
 
@@ -35,7 +35,7 @@ const posts = [
 export default function SamplePage() {
   return <main>
     <SubpageNav />
-    <section className="subpage-hero container"><div><p className="section-label">A sample month</p><h1>What one webinar turned into</h1><p className="lede">We never publish client work: every campaign stays confidential. So this sample is built from a fictional firm and speaker. The files are exactly what our production system made from the recording, with the same format, design and checks a client receives.</p></div><div className="source-summary"><p>The source</p><div className="source-summary-main"><b aria-hidden="true">▶</b><div><strong>“Why approved rate changes quietly revert”</strong><span>Northstar Advisory · client webinar · Maya Chen, Managing Partner</span></div></div><div className="timeline"><span><b>Day 1</b> recording in</span><span><b>Day 2</b> review link</span><span><b>Day 3</b> final files</span></div></div></section>
+    <section className="subpage-hero container"><div><p className="section-label">A sample campaign</p><h1>What one webinar turned into</h1><p className="lede">We never publish client work: every campaign stays confidential. So this sample is built from a fictional firm and speaker. The files are exactly what our production system made from the recording, with the same format, design and checks a client receives.</p></div><div className="source-summary"><p>The source</p><div className="source-summary-main"><b aria-hidden="true">▶</b><div><strong>“Why approved rate changes quietly revert”</strong><span>Northstar Advisory · client webinar · Maya Chen, Managing Partner</span></div></div><div className="timeline"><span><b>Day 1</b> recording in</span><span><b>Day 2</b> review link</span><span><b>Day 3</b> final files</span></div></div></section>
 
     <section className="paper-two"><div className="container sample-section">
       <div className="sample-heading"><div><p className="section-label">The guide</p><h2>A 10-page field guide in the client’s own brand</h2></div><p>Typography and colour are taken from the client’s website. Every quote and figure is checked against the recording and marked with the time it was said. <a className="text-link" href={`${A}/northstar-field-guide.pdf`} target="_blank" rel="noreferrer">Open the full PDF →</a></p></div>
@@ -77,7 +77,7 @@ export default function SamplePage() {
 
     <section className="paper-two"><div className="container sample-section sample-split"><div className="sample-copy"><p className="section-label">The landing-page copy</p><h2>Labelled blocks, ready to place</h2><p>Delivered with each block labelled, so whoever runs the website can place it without a briefing.</p></div><div className="landing-blocks"><div><span>Eyebrow</span><p>Guide for managing partners</p></div><div><span>Headline</span><p className="landing-headline">The rate the partners approved is not necessarily the rate clients pay</p></div><div><span>Subheadline</span><p>How to prepare the client conversation, decide what the first no may change and check what was invoiced ninety days later.</p></div><div><span>Form heading</span><p>Get the rate-change guide</p></div><div><span>Button</span><p>Download the guide</p></div></div></div></section>
 
-    <section className="pricing final-cta"><h2>Want to see this for your own recording?</h2><p>Send us one webinar. If it is a fit, we send a free watermarked preview of the campaign we would build.</p><Link className="button button-inverse" href="/apply">Start without a sales call</Link></section>
+    <section className="pricing final-cta"><h2>Want to see this for your own recording?</h2><p>Send us one webinar. If it is a fit, we send a free preview of the campaign we would build.</p><Link className="button button-inverse" href="/apply">Start without a sales call</Link></section>
     <SiteFooter note="Client campaigns are confidential and never published. Northstar Advisory, Maya Chen and the figures in this sample are fictional; the files are output from our production system." />
   </main>;
 }

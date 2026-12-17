@@ -5,7 +5,7 @@ import { brand } from '@/lib/brand';
 
 export const metadata: Metadata = {
   title: 'Terms — Afterword',
-  description: 'The terms for an Afterword Monthly membership: scope, delivery, payment, cancellation and ownership.',
+  description: 'The terms for an Afterword first campaign and membership: scope, delivery, payment, cancellation and ownership.',
 };
 
 export default function TermsPage() {
@@ -14,14 +14,14 @@ export default function TermsPage() {
     <section className="subpage-hero container">
       <div>
         <p className="section-label">Terms</p>
-        <h1>A monthly service with a fixed scope.</h1>
+        <h1>Two recordings a month, at a fixed price.</h1>
       </div>
       <p className="hero-side">These terms apply when you buy a first campaign or start an Afterword Monthly membership. They are written to be read, not to be found later.</p>
     </section>
 
     <section className="paper-two">
       <div className="container legal-page">
-        <p className="legal-updated">Last updated 13 November 2026</p>
+        <p className="legal-updated">Last updated 17 December 2026</p>
 
         <section>
           <h2>Who you are working with</h2>
@@ -29,40 +29,47 @@ export default function TermsPage() {
         </section>
 
         <section>
-          <h2>What each month includes</h2>
-          <p>Each month, you send one recording you own or have the right to use: a webinar, podcast episode, workshop or talk. From it we produce one campaign:</p>
+          <h2>What the membership includes</h2>
+          <p>Each month you may send two recordings you own or have the right to use (a podcast episode, webinar, workshop or talk). A request is one of those recordings, or changes to a campaign we have made for you. From each recording we produce one campaign:</p>
           <ul>
             <li>A designed guide (typically 8–16 pages) as a PDF.</li>
             <li>Eight LinkedIn posts, each with a visual, and a LinkedIn carousel.</li>
             <li>Three emails and labelled landing-page copy.</li>
             <li>Short motion clips, and captioned speaker clips when you send the audio or video file.</li>
           </ul>
-          <p>The scope is fixed. Additional recordings, extra formats or custom work are quoted separately before any work starts.</p>
+          <p>The membership covers two recordings a month. We work on one request at a time: when we deliver it, you may send the next, up to two in that month. Further recordings are quoted before we start.</p>
+          <p><strong>Fair use.</strong></p>
+          <ul>
+            <li>A recording may be up to 90 minutes. Longer recordings are split into separate requests or quoted before we start.</li>
+            <li>One request is active at a time per membership. Several requests sent together are worked through in order.</li>
+            <li>Formats outside the campaign above, such as a produced short film, a website build or paid-ad management, are quoted separately before any work starts.</li>
+          </ul>
         </section>
 
         <section>
           <h2>Delivery and revisions</h2>
-          <p>We send a private review link within 48 hours of complete intake: the recording, your website, and answers to the intake questions. You then have one consolidated revision round: send all changes together, and we deliver the final files after applying them. Further changes after the final delivery count toward the next month.</p>
+          <p>We send a private review link within 72 hours of complete intake: the recording, your website, and answers to the intake questions. Delivery times are business days and are targets we aim to meet, not guarantees. Revisions are unlimited: send your changes together in one note each time, and we apply them and send the campaign back, usually within 72 hours. While a campaign is in revision, it is your active request.</p>
           <p>Every quote and figure is checked against your recording. You remain responsible for approving the content before you publish it, including any claims about your own business, clients or results.</p>
         </section>
 
         <section>
           <h2>Price and payment</h2>
-          <p>We start with a free preview, built from a recording you already have: a watermarked guide cover, two to three spreads, and two LinkedIn posts. The preview is ours; please do not publish or reuse it. The preview is offered once per firm, to firms we accept.</p>
-          <p>The full first campaign is a one-time fee of US$499. We send the review link within 48 hours of complete intake, once that payment has been received. If you do not buy the first campaign, you owe nothing, and the campaign stays ours: please do not publish or reuse it.</p>
-          <p>If you continue, the founding membership is US$1,500 per month, billed in advance each month through our payment provider, for one recording a month. The founding rate stays the same for as long as your membership continues without a break. After the first campaign, production for a month starts once that month’s payment has been received.</p>
+          <p>We start with a free preview, built from a recording you already have: a guide cover, two to three spreads, and two LinkedIn posts. The preview is ours; please do not publish or reuse it. The preview is offered once per firm, to firms we accept.</p>
+          <p>The full first campaign is a one-time fee of US$499, paid in advance through our payment provider. We start production once that payment and complete intake have been received, and send the review link within 72 hours. If you do not buy the first campaign, you owe nothing, and the campaign stays ours: please do not publish or reuse it, and we take down any guide page we host for it.</p>
+          <p>Paying is not a decision to publish. Nothing we host for you, such as the guide page, its PDF and its sign-up form, goes public until you have approved the campaign.</p>
+          <p>If you continue, the membership described above is US$1,500 per month for two recordings a month. The membership is billed in advance each month, and we work on requests while the membership is paid.</p>
           <p>Prices exclude any taxes that apply to you, such as VAT or sales tax, which are added where required.</p>
         </section>
 
         <section>
           <h2>Cancelling</h2>
-          <p>There is no minimum term. You can cancel at any time by email; the cancellation takes effect at the end of the month you have paid for, and you are not charged again. The first campaign and paid months are not refunded once the review link for that work has been sent. If we cannot deliver a campaign or month you have paid for, we refund that fee in full.</p>
+          <p>There is no minimum term. You can cancel at any time by email; the cancellation takes effect at the end of the month you have paid for, and you are not charged again. A request in progress when the membership ends is completed. The first campaign and paid months are not refunded once the review link for that work has been sent. If we cannot deliver a campaign or month you have paid for, we refund that fee in full.</p>
           <p>We may end the membership with 30 days’ notice, or immediately if payment fails and is not resolved within 14 days, or if a recording would require us to publish unlawful or misleading content.</p>
         </section>
 
         <section>
           <h2>Ownership and use</h2>
-          <p>You keep all rights to your recordings and materials. Once a campaign or month is paid for, the finished files we deliver for it are yours to use, edit and publish without restriction or attribution.</p>
+          <p>You keep all rights to your recordings and materials. Once a campaign or membership month is paid for, the finished files we deliver in it are yours to use, edit and publish without restriction or attribution.</p>
           <p>We keep the right to our templates, design system, software and methods, which are not transferred. Client campaigns are confidential: we never publish your work or name you as a client without your written permission.</p>
         </section>
 

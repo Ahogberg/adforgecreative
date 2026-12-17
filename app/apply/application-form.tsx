@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, type SyntheticEvent } from 'react';
+import { useEffect, useState, type SyntheticEvent } from 'react';
 import { useRouter } from 'next/navigation';
 
 export function ApplicationForm({ apiUrl, contactEmail }: { apiUrl: string; contactEmail: string }) {
@@ -8,6 +8,13 @@ export function ApplicationForm({ apiUrl, contactEmail }: { apiUrl: string; cont
   const [state, setState] = useState<'idle' | 'sending' | 'error'>('idle');
   const [message, setMessage] = useState('');
   const [fallback, setFallback] = useState('');
+  // An episode chosen in the podcast finder arrives as ?feed=…&episode=… and is carried into the application.
+  const [chosen, setChosen] = useState<{ feed: string; episode: string }>({ feed: '', episode: '' });
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    // oxlint-disable-next-line react/react-compiler -- the query string is only available after mount
+    setChosen({ feed: (params.get('feed') ?? '').slice(0, 1000), episode: (params.get('episode') ?? '').slice(0, 300) });
+  }, []);
 
   async function submit(event: SyntheticEvent<HTMLFormElement, SubmitEvent>) {
     event.preventDefault();
@@ -30,8 +37,8 @@ export function ApplicationForm({ apiUrl, contactEmail }: { apiUrl: string; cont
       if (response.status === 429) throw new Error('Too many applications from this network right now.');
       if (!response.ok) throw new Error('We could not submit the application.');
       const result = await response.json() as { projectId: string };
-      const email = field(data, 'contactEmail');
-      router.push(`/thank-you?email=${encodeURIComponent(email)}&ref=${encodeURIComponent(result.projectId.slice(0, 8))}`);
+      // Only a short reference goes in the address bar; the email address stays out of browser history.
+      router.push(`/thank-you?ref=${encodeURIComponent(result.projectId.slice(0, 8))}`);
     } catch (error) {
       // Never lose an application: offer the same answers as a prefilled email.
       setState('error');
@@ -57,9 +64,11 @@ export function ApplicationForm({ apiUrl, contactEmail }: { apiUrl: string; cont
         <label>Company website<input name="website" type="url" required placeholder="https://company.com" /></label>
       </div>
       <div className="field-grid two">
-        <label>Source type<select name="sourceType" defaultValue="webinar"><option value="webinar">Webinar</option><option value="podcast">Podcast</option><option value="workshop">Workshop</option><option value="keynote">Keynote</option><option value="interview">Interview</option><option value="presentation">Presentation</option></select></label>
-        <label>Public source URL<input name="sourceUrl" type="url" placeholder="https://..." /></label>
+        <label>Source type<select name="sourceType" defaultValue="podcast"><option value="podcast">Podcast episode</option><option value="webinar">Webinar</option><option value="workshop">Workshop</option><option value="keynote">Keynote</option><option value="interview">Interview</option><option value="presentation">Presentation</option></select></label>
+        <label>Link to the episode<input key={chosen.feed} name="sourceUrl" type="url" defaultValue={chosen.feed} placeholder="https://..." /></label>
       </div>
+      {chosen.episode && <p className="form-fineprint">Chosen episode: <strong>{chosen.episode}</strong><input type="hidden" name="episodeTitle" value={chosen.episode} /></p>}
+      <p className="form-fineprint">Before you pay anything, we ask you for the audio file or a transcript of the episode, so the campaign is built from the recording itself.</p>
       <label>Who should this campaign help?<textarea name="audience" required minLength={3} placeholder="Operations leaders at 50–500 person professional-services firms" /></label>
       <label>What do you sell?<textarea name="offer" required minLength={3} placeholder="The offer and the business problem it solves" /></label>
       <label>What should the reader do next?<input name="callToAction" required minLength={3} placeholder="Book a 30-minute assessment" /></label>
@@ -67,7 +76,7 @@ export function ApplicationForm({ apiUrl, contactEmail }: { apiUrl: string; cont
       <label>Who is the expert in the recording? <small>Optional</small><input name="expertName" placeholder="Maya Chen, Managing Partner" /></label>
       <label>Three of their own LinkedIn posts <small>Optional, but the best way to get their voice right</small><textarea name="voiceExamples" rows={6} placeholder={'Paste posts they wrote themselves.\n---\nSeparate posts with a line of three dashes.'} /></label>
       <label>Voice notes <small>Optional</small><textarea name="toneNotes" placeholder="Direct, evidence-led, warm; avoid hype" /></label>
-      <label className="form-confirm"><input name="priceConfirmed" type="checkbox" required /><span>I understand the first campaign is $499 and the founding membership is $1,500/month. This application does not take payment. <a href="/terms" target="_blank" rel="noreferrer">Read the terms</a>.</span></label>
+      <label className="form-confirm"><input name="priceConfirmed" type="checkbox" required /><span>I understand the first campaign is $499 and the membership is $1,500/month for two recordings. This application does not take payment. <a href="/terms" target="_blank" rel="noreferrer">Read the terms</a>.</span></label>
       <input type="hidden" name="primaryColor" value="#1F4D3A" />
       <button className="button button-primary form-submit" disabled={state === 'sending'}>
         {state === 'sending' ? 'Sending…' : apiUrl ? 'Send application' : 'Open email application'}
@@ -85,6 +94,7 @@ function mailtoLink(contactEmail: string, data: FormData, referral: string): str
     `Email: ${field(data, 'contactEmail')}`,
     `Website: ${field(data, 'website')}`,
     `Source: ${field(data, 'sourceUrl')}`,
+    `Episode: ${field(data, 'episodeTitle')}`,
     `Audience: ${field(data, 'audience')}`,
     `Offer: ${field(data, 'offer')}`,
     `CTA: ${field(data, 'callToAction')}`,
@@ -93,7 +103,7 @@ function mailtoLink(contactEmail: string, data: FormData, referral: string): str
     `Preferred start: ${field(data, 'startTiming')}`,
     referral ? `Preview reference: ${referral}` : '',
   ].join('\n');
-  return `mailto:${contactEmail}?subject=${encodeURIComponent('Afterword founding membership application')}&body=${encodeURIComponent(body)}`;
+  return `mailto:${contactEmail}?subject=${encodeURIComponent('Afterword application')}&body=${encodeURIComponent(body)}`;
 }
 
 function field(data: FormData, name: string): string {
