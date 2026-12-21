@@ -20,7 +20,7 @@ export default function PrivacyPage() {
 
     <section className="paper-two">
       <div className="container legal-page">
-        <p className="legal-updated">Last updated 15 September 2026</p>
+        <p className="legal-updated">Last updated 21 December 2026</p>
 
         <section>
           <h2>Who is responsible</h2>
@@ -32,6 +32,7 @@ export default function PrivacyPage() {
           <p>When you apply or become a client, we may collect your name, work email, company, website, source links, project answers, correspondence, and the materials needed to deliver the service.</p>
           <p>For carefully targeted business outreach, we may use professional contact details, company information, public source material, and a record of our contact with you. We do not buy broad consumer lists or use sensitive personal information for outreach.</p>
           <p>Basic technical logs may also be processed to operate and protect the website.</p>
+          <p>The site uses Vercel Web Analytics to count page views, referrers, and a small set of conversion actions such as apply-button clicks, sample-file opens, and successful applications. These measurements do not use advertising cookies, and they do not include the answers you type into the application form.</p>
         </section>
 
         <section>
@@ -41,6 +42,7 @@ export default function PrivacyPage() {
             <li>To produce, review, and deliver client work.</li>
             <li>To send proportionate, relevant business-to-business outreach based on our legitimate interests.</li>
             <li>To operate the service, prevent abuse, keep records, and meet legal obligations.</li>
+            <li>To understand which pages and conversion steps visitors use, so the site can be improved.</li>
           </ul>
           <p>We do not make solely automated decisions that produce legal or similarly significant effects.</p>
         </section>
