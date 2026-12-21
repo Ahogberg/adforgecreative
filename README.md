@@ -29,3 +29,7 @@ npm run build
 ```
 
 The generated Open Graph image lives at `public/og.png`. The previous static site is preserved under `legacy/index.html` for reference. Brand name, contact email, and canonical URL are centralized in `lib/brand.ts`.
+
+## Analytics
+
+Vercel Web Analytics is loaded from the root layout. Custom funnel events are defined in `app/funnel-events.ts`. Enable Web Analytics for the `adforgecreative` project in the Vercel dashboard before production traffic is recorded. Custom events require a Pro or Enterprise plan.

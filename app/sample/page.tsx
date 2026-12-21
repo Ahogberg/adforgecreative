@@ -1,8 +1,9 @@
 /* oxlint-disable next/no-img-element -- vinext's next/image shim currently throws during client hydration */
 /* oxlint-disable jsx-a11y/no-noninteractive-tabindex -- the slide strip is a keyboard-scrollable region */
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { SiteFooter, SubpageNav } from '../site-chrome';
+import { TrackedAnchor, TrackedLink } from '../funnel';
+import { funnelEvents } from '../funnel-events';
 
 export const metadata: Metadata = {
   title: 'A sample campaign — Afterword',
@@ -38,16 +39,16 @@ export default function SamplePage() {
     <section className="subpage-hero container"><div><p className="section-label">A sample campaign</p><h1>What one webinar turned into</h1><p className="lede">We never publish client work: every campaign stays confidential. So this sample is built from a fictional firm and speaker. The files are exactly what our production system made from the recording, with the same format, design and checks a client receives.</p></div><div className="source-summary"><p>The source</p><div className="source-summary-main"><b aria-hidden="true">▶</b><div><strong>“Why approved rate changes quietly revert”</strong><span>Northstar Advisory · client webinar · Maya Chen, Managing Partner</span></div></div><div className="timeline"><span><b>Day 1</b> recording in</span><span><b>Day 2</b> review link</span><span><b>Day 3</b> final files</span></div></div></section>
 
     <section className="paper-two"><div className="container sample-section">
-      <div className="sample-heading"><div><p className="section-label">The guide</p><h2>A 10-page field guide in the client’s own brand</h2></div><p>Typography and colour are taken from the client’s website. Every quote and figure is checked against the recording and marked with the time it was said. <a className="text-link" href={`${A}/northstar-field-guide.pdf`} target="_blank" rel="noreferrer">Open the full PDF →</a></p></div>
+      <div className="sample-heading"><div><p className="section-label">The guide</p><h2>A 10-page field guide in the client’s own brand</h2></div><p>Typography and colour are taken from the client’s website. Every quote and figure is checked against the recording and marked with the time it was said. <TrackedAnchor className="text-link" href={`${A}/northstar-field-guide.pdf`} target="_blank" rel="noreferrer" event={funnelEvents.sampleClick} eventData={{ location: 'sample', target: 'guide' }}>Open the full PDF →</TrackedAnchor></p></div>
       <div className="guide-showcase">
-        <a className="guide-cover-shot" href={`${A}/northstar-field-guide.pdf`} target="_blank" rel="noreferrer"><img src={`${A}/guide-01.webp`} alt="Cover of the Northstar Advisory field guide: The rate the partners approved is not necessarily the rate clients pay" width={636} height={900} /></a>
+        <TrackedAnchor className="guide-cover-shot" href={`${A}/northstar-field-guide.pdf`} target="_blank" rel="noreferrer" event={funnelEvents.sampleClick} eventData={{ location: 'sample', target: 'guide' }}><img src={`${A}/guide-01.webp`} alt="Cover of the Northstar Advisory field guide: The rate the partners approved is not necessarily the rate clients pay" width={636} height={900} /></TrackedAnchor>
         <div className="sample-copy"><p className="section-label">Built around one argument</p><h2>The rate the partners approved is not necessarily the rate clients pay</h2><p>The webinar kept returning to one idea: rate changes fail in the handover from partners to account teams, not in the spreadsheet. The guide argues that point, using the speaker’s own examples as evidence.</p><ol className="toc">{toc.map(([n, title, kind]) => <li key={n}><span>{n}</span><span>{title}</span><time>{kind}</time></li>)}</ol></div>
       </div>
       <div className="spread-grid">{spreads.map((s) => <figure key={s.page}><img src={`${A}/guide-${two(s.page)}.webp`} alt={`Guide page ${s.page}`} width={636} height={900} loading="lazy" /><figcaption>{s.caption}</figcaption></figure>)}</div>
     </div></section>
 
     <section className="container sample-section">
-      <div className="sample-heading"><div><p className="section-label">The LinkedIn carousel</p><h2>The guide’s argument in eight slides</h2></div><p>Uploaded to LinkedIn as a document post, so readers swipe through it in the feed. <a className="text-link" href={`${A}/northstar-linkedin-carousel.pdf`} target="_blank" rel="noreferrer">Open the carousel PDF →</a></p></div>
+      <div className="sample-heading"><div><p className="section-label">The LinkedIn carousel</p><h2>The guide’s argument in eight slides</h2></div><p>Uploaded to LinkedIn as a document post, so readers swipe through it in the feed. <TrackedAnchor className="text-link" href={`${A}/northstar-linkedin-carousel.pdf`} target="_blank" rel="noreferrer" event={funnelEvents.sampleClick} eventData={{ location: 'sample', target: 'carousel' }}>Open the carousel PDF →</TrackedAnchor></p></div>
       <div className="slide-strip" tabIndex={0} aria-label="Carousel slides, scroll sideways">{Array.from({ length: 8 }, (_, i) => <img key={i} src={`${A}/carousel-slide-${two(i + 1)}.webp`} alt={`Carousel slide ${i + 1} of 8`} width={720} height={900} loading="lazy" />)}</div>
     </section>
 
@@ -66,7 +67,7 @@ export default function SamplePage() {
     </section>
 
     <section className="paper-two"><div className="container sample-section">
-      <div className="sample-heading"><div><p className="section-label">The brief and the plan</p><h2>Why this angle, and when each piece goes out</h2></div><p>An editorial brief shows the strongest ideas in the recording, the angle we chose and what we left out. The 30-day plan schedules every piece, with a calendar file that adds it all in one click. <a className="text-link" href={`${A}/northstar-brief-and-plan.pdf`} target="_blank" rel="noreferrer">Open the PDF →</a></p></div>
+      <div className="sample-heading"><div><p className="section-label">The brief and the plan</p><h2>Why this angle, and when each piece goes out</h2></div><p>An editorial brief shows the strongest ideas in the recording, the angle we chose and what we left out. The 30-day plan schedules every piece, with a calendar file that adds it all in one click. <TrackedAnchor className="text-link" href={`${A}/northstar-brief-and-plan.pdf`} target="_blank" rel="noreferrer" event={funnelEvents.sampleClick} eventData={{ location: 'sample', target: 'brief' }}>Open the PDF →</TrackedAnchor></p></div>
       <div className="spread-grid two-up">
         <figure><img src={`${A}/brief-01.webp`} alt="Editorial brief for the Northstar campaign" width={636} height={900} loading="lazy" /><figcaption>The editorial brief: the angle, the three strongest ideas and what was left out.</figcaption></figure>
         <figure><img src={`${A}/brief-02.webp`} alt="30-day publishing plan for the Northstar campaign" width={636} height={900} loading="lazy" /><figcaption>The publishing plan, also delivered as a calendar file.</figcaption></figure>
@@ -77,7 +78,7 @@ export default function SamplePage() {
 
     <section className="paper-two"><div className="container sample-section sample-split"><div className="sample-copy"><p className="section-label">The landing-page copy</p><h2>Labelled blocks, ready to place</h2><p>Delivered with each block labelled, so whoever runs the website can place it without a briefing.</p></div><div className="landing-blocks"><div><span>Eyebrow</span><p>Guide for managing partners</p></div><div><span>Headline</span><p className="landing-headline">The rate the partners approved is not necessarily the rate clients pay</p></div><div><span>Subheadline</span><p>How to prepare the client conversation, decide what the first no may change and check what was invoiced ninety days later.</p></div><div><span>Form heading</span><p>Get the rate-change guide</p></div><div><span>Button</span><p>Download the guide</p></div></div></div></section>
 
-    <section className="pricing final-cta"><h2>Want to see this for your own recording?</h2><p>Send us one webinar. If it is a fit, we send a free preview of the campaign we would build.</p><Link className="button button-inverse" href="/apply">Start without a sales call</Link></section>
+    <section className="pricing final-cta"><h2>Want to see this for your own recording?</h2><p>Send us one webinar. If it is a fit, we send a free preview of the campaign we would build.</p><TrackedLink className="button button-inverse" href="/apply" event={funnelEvents.ctaClick} eventData={{ location: 'sample' }}>Start without a sales call</TrackedLink></section>
     <SiteFooter note="Client campaigns are confidential and never published. Northstar Advisory, Maya Chen and the figures in this sample are fictional; the files are output from our production system." />
   </main>;
 }

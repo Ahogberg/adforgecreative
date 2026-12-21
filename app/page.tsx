@@ -1,10 +1,11 @@
 /* oxlint-disable next/no-img-element -- vinext's next/image shim currently throws during client hydration */
-import Link from 'next/link';
 import { Check } from 'lucide-react';
 import { MainNav, SiteFooter } from './site-chrome';
 import { PodcastFinder } from './podcast-finder';
 import { Reveal } from './reveal';
 import { DrawWhenSeen } from './draw-when-seen';
+import { TrackedLink } from './funnel';
+import { funnelEvents } from './funnel-events';
 
 // Sample content: The Exit Room is a fictional show, labelled as a sample wherever it appears.
 const transcript: Array<[string, string]> = [
@@ -143,7 +144,7 @@ export default function Home() {
               </ol>
             </div>
           </div>
-          <p className="story-foot">The Exit Room is a sample show. <Link className="text-link" href="/sample">See a real sample campaign, guide included →</Link></p>
+          <p className="story-foot">The Exit Room is a sample show. <TrackedLink className="text-link" href="/sample" event={funnelEvents.sampleClick} eventData={{ location: 'home', target: 'page' }}>See a real sample campaign, guide included →</TrackedLink></p>
         </Reveal>
       </section>
 
@@ -194,7 +195,7 @@ export default function Home() {
 
       <section className="pricing pricing-calm" id="pricing" aria-labelledby="pricing-title"><div className="container pricing-grid">
         <div className="pricing-copy"><h2 id="pricing-title">See the work first. Then a fixed monthly price.</h2><p>I send a free preview from a recording you already have: the guide cover, two to three spreads, and two LinkedIn posts. The full first campaign is $499. The scope is fixed, so there are no hours to track and nothing to negotiate. Anything outside it, I quote before I start.</p><div className="ladder" aria-label="Membership"><p className="ladder-title">Membership</p><p>Two recordings a month, $1,500, cancel anytime. Each campaign comes back within 72 hours, with as many revisions as you need.</p></div></div>
-        <div className="price-card"><div className="price-head"><span><small>Afterword</small><b>Full first campaign</b></span><strong>$499<small> once</small></strong></div><ul>{priceItems.map(item => <li key={item}><Check size={18} />{item}</li>)}</ul><Link className="button button-primary button-full" href="/apply">Start with a free preview</Link><p>Free preview first. Membership is two recordings a month, $1,500.</p></div>
+        <div className="price-card"><div className="price-head"><span><small>Afterword</small><b>Full first campaign</b></span><strong>$499<small> once</small></strong></div><ul>{priceItems.map(item => <li key={item}><Check size={18} />{item}</li>)}</ul><TrackedLink className="button button-primary button-full" href="/apply" event={funnelEvents.ctaClick} eventData={{ location: 'pricing' }}>Start with a free preview</TrackedLink><p>Free preview first. Membership is two recordings a month, $1,500.</p></div>
       </div></section>
 
       <section className="faq-section container"><div><h2>Questions I get asked</h2></div><div className="faq-list">
@@ -208,7 +209,7 @@ export default function Home() {
         <details><summary>Is this a long-term contract?</summary><p>No. It is a monthly membership you can pause or cancel anytime. Keep it while you are recording, stop when you are not.</p></details>
       </div></section>
 
-      <section className="final-cta paper-two"><h2>Send me a recording and I’ll send a free preview</h2><p>A public link and your website are enough. If it is a fit, I send a free preview of the campaign I would build: the guide cover, two to three spreads, and two LinkedIn posts.</p><Link className="button button-primary" href="/apply">Start with a free preview</Link></section>
+      <section className="final-cta paper-two"><h2>Send me a recording and I’ll send a free preview</h2><p>A public link and your website are enough. If it is a fit, I send a free preview of the campaign I would build: the guide cover, two to three spreads, and two LinkedIn posts.</p><TrackedLink className="button button-primary" href="/apply" event={funnelEvents.ctaClick} eventData={{ location: 'home_final' }}>Start with a free preview</TrackedLink></section>
       <SiteFooter />
     </main>
   );

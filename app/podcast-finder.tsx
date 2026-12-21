@@ -1,7 +1,8 @@
 'use client';
 
-import Link from 'next/link';
 import { useId, useState, type SyntheticEvent } from 'react';
+import { TrackedLink, trackFunnel } from './funnel';
+import { funnelEvents } from './funnel-events';
 
 type Pick = { title: string; published?: string; minutes?: number; reason: string };
 type Result = { show: string; total: number; picks: Pick[] };
@@ -29,12 +30,20 @@ export function PodcastFinder() {
       return;
     }
     setState({ kind: 'loading' });
+    trackFunnel(funnelEvents.finderSubmit);
     try {
       const res = await fetch('/api/episodes', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ url }) });
       const data = (await res.json()) as Result & { error?: string };
-      if (!res.ok) setState({ kind: 'error', message: data.error ?? 'We could not read that feed.' });
-      else setState({ kind: 'done', result: data as Result });
+      if (!res.ok) {
+        trackFunnel(funnelEvents.finderResult, { outcome: 'error' });
+        setState({ kind: 'error', message: data.error ?? 'We could not read that feed.' });
+      } else {
+        const result = data as Result;
+        trackFunnel(funnelEvents.finderResult, { outcome: result.picks.length === 0 ? 'empty' : 'success', picks: result.picks.length });
+        setState({ kind: 'done', result });
+      }
     } catch {
+      trackFunnel(funnelEvents.finderResult, { outcome: 'error' });
       setState({ kind: 'error', message: 'We could not reach the server. Check your connection and try again.' });
     }
   }
@@ -78,14 +87,14 @@ export function PodcastFinder() {
                       <span className="finder-title">{p.title}</span>
                       <span className="finder-meta">{[p.minutes && `${p.minutes} min`, p.published].filter(Boolean).join(' · ')}</span>
                       <span className="finder-reason">{p.reason}</span>
-                      <Link className="text-link finder-use" href={applyHref(url, p.title)}>Use this episode</Link>
+                      <TrackedLink className="text-link finder-use" href={applyHref(url, p.title)} event={funnelEvents.episodeSelect} eventData={{ location: 'finder_episode' }}>Use this episode</TrackedLink>
                     </li>
                   ))}
                 </ol>
               </>
             )}
             <div className="finder-next">
-              <Link className="button button-primary" href={applyHref(url, state.result.picks[0]?.title)}>Start a free preview with one of these</Link>
+              <TrackedLink className="button button-primary" href={applyHref(url, state.result.picks[0]?.title)} event={funnelEvents.episodeSelect} eventData={{ location: 'finder' }}>Start a free preview with one of these</TrackedLink>
               <span>The full first campaign is $499.</span>
             </div>
           </div>

@@ -2,6 +2,8 @@
 
 import { useEffect, useState, type SyntheticEvent } from 'react';
 import { useRouter } from 'next/navigation';
+import { trackFunnel } from '../funnel';
+import { funnelEvents } from '../funnel-events';
 
 export function ApplicationForm({ apiUrl, contactEmail }: { apiUrl: string; contactEmail: string }) {
   const router = useRouter();
@@ -24,7 +26,16 @@ export function ApplicationForm({ apiUrl, contactEmail }: { apiUrl: string; cont
     if (referral) data.set('referral', referral);
 
     const mailto = mailtoLink(contactEmail, data, referral);
+    const sourceType = field(data, 'sourceType') || 'unknown';
+    const startTiming = field(data, 'startTiming') || 'unknown';
+    trackFunnel(funnelEvents.applySubmit, {
+      source: sourceType,
+      timing: startTiming,
+      episode: chosen.episode ? 'selected' : 'none',
+      referral: referral ? 'preview' : 'none',
+    });
     if (!apiUrl) {
+      trackFunnel(funnelEvents.applyError, { reason: 'email' });
       window.location.href = mailto;
       return;
     }
@@ -37,10 +48,12 @@ export function ApplicationForm({ apiUrl, contactEmail }: { apiUrl: string; cont
       if (response.status === 429) throw new Error('Too many applications from this network right now.');
       if (!response.ok) throw new Error('We could not submit the application.');
       const result = await response.json() as { projectId: string };
+      trackFunnel(funnelEvents.applySuccess, { source: sourceType });
       // Only a short reference goes in the address bar; the email address stays out of browser history.
       router.push(`/thank-you?ref=${encodeURIComponent(result.projectId.slice(0, 8))}`);
     } catch (error) {
       // Never lose an application: offer the same answers as a prefilled email.
+      trackFunnel(funnelEvents.applyError, { reason: error instanceof TypeError ? 'network' : responseReason(error) });
       setState('error');
       const reason = error instanceof TypeError ? 'We could not reach our server.' : error instanceof Error ? error.message : 'Something went wrong.';
       setMessage(`${reason} Your answers are still here.`);
@@ -109,4 +122,9 @@ function mailtoLink(contactEmail: string, data: FormData, referral: string): str
 function field(data: FormData, name: string): string {
   const value = data.get(name);
   return typeof value === 'string' ? value : '';
+}
+
+function responseReason(error: unknown): string {
+  if (error instanceof Error && error.message.includes('Too many applications')) return 'rate_limit';
+  return 'server';
 }

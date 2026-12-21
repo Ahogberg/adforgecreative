@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import { brand } from '@/lib/brand';
+import { TrackedLink } from './funnel';
+import { funnelEvents } from './funnel-events';
 
 export function Wordmark() {
   return (
@@ -16,10 +18,10 @@ export function MainNav() {
         <Wordmark />
         <div className="nav-links">
           <a href="#how">How it works</a>
-          <Link href="/sample">Sample campaign</Link>
+          <TrackedLink href="/sample" event={funnelEvents.sampleClick} eventData={{ location: 'nav', target: 'page' }}>Sample campaign</TrackedLink>
           <a href="#pricing">Pricing</a>
         </div>
-        <Link className="button button-small button-primary nav-cta" href="/apply">Start with a free preview</Link>
+        <TrackedLink className="button button-small button-primary nav-cta" href="/apply" event={funnelEvents.ctaClick} eventData={{ location: 'nav' }}>Start with a free preview</TrackedLink>
       </nav>
     </header>
   );
@@ -31,7 +33,7 @@ export function SubpageNav({ apply = true }: { apply?: boolean }) {
       <Wordmark />
       <div className="subnav-links">
         <Link className="back-link" href="/">← Back to the service</Link>
-        {apply && <Link className="button button-small button-primary" href="/apply">Apply</Link>}
+        {apply && <TrackedLink className="button button-small button-primary" href="/apply" event={funnelEvents.ctaClick} eventData={{ location: 'subnav' }}>Apply</TrackedLink>}
       </div>
     </nav>
   );
@@ -45,9 +47,9 @@ export function SiteFooter({ note }: { note?: string }) {
         <div className="footer-center">
           {note && <p>{note}</p>}
           <div className="footer-links">
-            <Link href="/sample">Sample campaign</Link>
+            <TrackedLink href="/sample" event={funnelEvents.sampleClick} eventData={{ location: 'footer', target: 'page' }}>Sample campaign</TrackedLink>
             <Link href="/review">How review works</Link>
-            <Link href="/apply">Apply</Link>
+            <TrackedLink href="/apply" event={funnelEvents.ctaClick} eventData={{ location: 'footer' }}>Apply</TrackedLink>
             <Link href="/terms">Terms</Link>
             <Link href="/privacy">Privacy</Link>
           </div>
